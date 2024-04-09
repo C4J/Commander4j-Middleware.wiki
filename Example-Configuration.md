@@ -53,8 +53,8 @@ Although this example converts from plain text to xml there are many other optio
 ## Map
 | Element | Value | Description |
 | - |- | :- |
-| id | Unique ID | Simple ID which you want to use for the Map. |
-| enabled | Y or N | Simple way to enable or disable a map without having to delete it. Middleware needs to be restarted after changing. |
+| id | id | Simple ID which you want to use for the Map. |
+| enabled | Y or N | Simple way to enable or disable a map without having to delete it.<br>Middleware needs to be restarted after changing. |
 | description | string | Description of what the map does. |
 
 ### Input
