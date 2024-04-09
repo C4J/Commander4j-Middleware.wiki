@@ -105,6 +105,11 @@ Although this example converts from plain text to xml there are many other optio
         
 </xsl:stylesheet>
 ````
+The above is the XSLT style sheet that we are going to use to define how the output data should be written. Don't worry about the inner workings at this point. The middleware java code is going to do some of the work and read the ASCII data into memory and represent it as XML. This style sheet is then applied to that temporary xml to generate the output file.
+
+````xml
+<xsl:template match='data'>
+````
 
 # Email
 **email.xml**
