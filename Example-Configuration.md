@@ -102,9 +102,6 @@
 ````
 
 ````text
-abcdefghijklmnopqrstuvwxyz***
-12345678901234567890123456789
-00000000011111111112000000000
 1232     ABCB    5676    EFGF
 1233     ABCC    5677    EFGG
 1234     ABCD    5678    EFGH
@@ -119,9 +116,6 @@ abcdefghijklmnopqrstuvwxyz***
 
 ````xml
 <?xml version="1.0" encoding="UTF-8"?><test>
-   <barcode>abcd-rstu</barcode>
-   <barcode>1234-8901</barcode>
-   <barcode>0000-1120</barcode>
    <barcode>1232-5676</barcode>
    <barcode>1233-5677</barcode>
    <barcode>1234-5678</barcode>
