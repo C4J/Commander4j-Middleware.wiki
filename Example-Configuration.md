@@ -80,7 +80,7 @@ Although this example converts from plain text to xml there are many other optio
 | retryOpenFileDelay | nnn (milliseconds) | How long to wait before retrying a file operation. |
 | enableEmailNotifications | true or false | Enable or disable email notifications. |
 
-# Style Sheet
+# XSLT Style Sheet
 **ASCII_to_XML_Example.xsl**
 ````xsl
 <?xml version="1.0" encoding="UTF-8"?>
