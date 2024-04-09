@@ -14,7 +14,7 @@
     <map id="demo01" enabled="Y" description="GEN ASCII File Fixed Column to XML">
         <input id="in1" description="Read ASCII Flat File">
             <type>ASCII</type>
-            <path>./interface/input/408 (GEN ASCII File Fixed Column)</path>
+            <path>./interface/input/demo01 (GEN ASCII File Fixed Column)</path>
             <mask/>
             <inputPattern>1-4,18-21</inputPattern>
             <pollingInterval>1000</pollingInterval>
@@ -22,7 +22,7 @@
         </input>
 
         <output id="out1" enabled="Y" description="Write XML">
-            <path>./interface/output/408 (GEN XML)</path>
+            <path>./interface/output/demo01 (GEN XML)</path>
             <type>XML</type>
             <XSLT/>
         </output>
