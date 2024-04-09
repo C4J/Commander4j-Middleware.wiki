@@ -74,7 +74,7 @@ Although this example converts from plain text to xml there are many other optio
 | - |- | :- |
 | id | id | A map can have more than one output and each output must have a unique id.|
 | description | string | Meaningfull description of what the output is. |
-| path | string | Path to input folder. Can be a network share providing middleware has permissions. |
+| path | string | Path to output folder. Can be a network share providing middleware has permissions. |
 | type | ASCII | In this example we define the output type to be XML. |
 | XLST | string | Filename of the Style Sheet to use. Only the filename. Path will default.<br>In some scenarios this can be blank. |
 
