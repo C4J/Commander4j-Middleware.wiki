@@ -217,9 +217,10 @@ When a file is processed by middleware a number of log files will be created whi
 ````
 
 The above directory listing shows 3 files related to the processing of this sample message.<br><br>
-_2024_04_09_18_46_46_700 INPUT_BACKUP_ASCII GEN ASCII File Fixed Column 1.txt_ is a unmodified backup of the original input file.
+$\color{yellow}{\textsf{2024-04-09-18-46-46-700 INPUT-BACKUP-ASCII GEN ASCII File Fixed Column 1.txt}}$ is a unmodified backup of the original input file.
+<br>
+
+$\color{yellow}{\textsf{2024-04-09-18-46-46-716 INPUT-IMPORTED-ASCII-in1-GEN ASCII File Fixed Column 1.txt.xml}}$ shows the intermediate stage of the file in which the flat ascii text file has been converted into a XML file. This version is used as input to the XSLT Style Sheet.
 <br><br>
-_2024_04_09_18_46_46_716 INPUT_IMPORTED_ASCII_in1_GEN ASCII File Fixed Column 1.txt.xml_ shows the intermidiate stage of the file in which the flat ascii text file has been converted into a XML file which the XSLT Style Sheet can use as input.
-<br><br>
-_2024_04_09_18_46_46_757 INPUT_TRANSFORMED_ASCII_in1_GEN ASCII File Fixed Column 1.txt.xml_ is a copy of the ouput file generated.
+$\color{yellow}{\textsf{2024-04-09-18-46-46-757 INPUT-TRANSFORMED-ASCII-in1-GEN ASCII File Fixed Column 1.txt.xml}}$ is a copy of the ouput file generated.
 
