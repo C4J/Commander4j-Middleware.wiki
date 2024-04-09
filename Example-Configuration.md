@@ -215,7 +215,6 @@ When a file is processed by middleware a number of log files will be created whi
 2024_04_09_18_46_46_716 INPUT_IMPORTED_ASCII_in1_GEN ASCII File Fixed Column 1.txt.xml
 2024_04_09_18_46_46_757 INPUT_TRANSFORMED_ASCII_in1_GEN ASCII File Fixed Column 1.txt.xml
 ````
-
 The above directory listing shows 3 files related to the processing of this sample message.<br><br>
 
 ***
