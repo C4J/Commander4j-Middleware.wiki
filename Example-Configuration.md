@@ -4,6 +4,8 @@ This page will show the basic set of files required to perform a simple message 
 
 The config.xml file shown below is found in the <install folder>/xml folder. This example contains only 1 map (transformation) but there is no limit and you can configure a single instance of the program to perform multiple operations which run concurrenly in different background tasks (threads).
 
+Although this example converts from plain text to xml there are many other options which will be covered elsewhere in the wiki.
+
 ## config.xml
 ````xml
 <?xml version="1.0" encoding="UTF-8"?>
