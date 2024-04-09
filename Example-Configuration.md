@@ -6,7 +6,7 @@ The config.xml file shown below is found in the <install folder>/xml folder. Thi
 
 Although this example converts from plain text to xml there are many other options which will be covered elsewhere in the wiki.
 
-# config.xml
+# Configuration - config.xml
 ````xml
 <?xml version="1.0" encoding="UTF-8"?>
 <config description="c4jMiddleware Example">
@@ -79,7 +79,7 @@ Although this example converts from plain text to xml there are many other optio
 | retryOpenFileDelay | nnn (milliseconds) | How long to wait before retrying a file operation. |
 | enableEmailNotifications | true or false | Enable or disable email notifications. |
 
-# ASCII_to_XML_Example.xsl
+# Style Sheet - ASCII_to_XML_Example.xsl
 ````xsl
 <?xml version="1.0" encoding="UTF-8"?>
 <xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
@@ -106,7 +106,7 @@ Although this example converts from plain text to xml there are many other optio
 </xsl:stylesheet>
 ````
 
-# email.xml
+# Email - email.xml
 ````xml
 <?xml version="1.0" encoding="UTF-8"?>
 <emailSettings>
