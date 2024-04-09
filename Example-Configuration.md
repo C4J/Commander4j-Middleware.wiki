@@ -39,7 +39,11 @@ The config.xml file shown below is found in the <install folder>/xml folder. Thi
 
 ### logpath
 ### XSLTPath
-
+### logArchiveRetentionDays
+### retryOpenFileCount
+### retryOpenFileDelay
+### enableEmailNotifications
+### statusReportTime
 
 ## ASCII_to_XML_Example.xsl
 ````xsl
