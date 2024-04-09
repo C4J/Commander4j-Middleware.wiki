@@ -2,3 +2,6 @@ Commander4j Middleware was originally designed as a add-on component to the Comm
 
 
 ![middleware_animation1](https://github.com/C4J/Commander4j-Middleware/assets/20553038/3ac02860-85e2-4246-b673-da33abb3275b)
+
+
+[[Example Configuration]]
