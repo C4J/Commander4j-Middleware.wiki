@@ -24,7 +24,7 @@ Although this example converts from plain text to xml there are many other optio
         <input id="in1" description="Read ASCII Flat File">
             <type>ASCII</type>
             <path>./interface/input/demo01 (GEN ASCII File Fixed Column)</path>
-            <mask/>
+            <mask>txt</mask>
             <inputPattern>1-4,18-21</inputPattern>
             <pollingInterval>1000</pollingInterval>
             <XSLT>ASCII_to_XML_Example.xsl</XSLT>
@@ -60,12 +60,14 @@ Although this example converts from plain text to xml there are many other optio
 ### Input
 | Element | Value | Description |
 | - |- | :- |
-| map id | Blank or Path | Specifies where log files are saved - leave blank for default. |
-| map enabled | Blank or Path | Specified where XSTL (Style Sheets) used for xml transformations are located. |
-| map description | nnn | Number of days to keep log files before automatically deleting them. |
-| retryOpenFileCount | nnn | How many times should the program attempt to gain exclusive access to a file before returning an error. |
-| retryOpenFileDelay | nnn (milliseconds) | How long to wait before retrying a file operation. |
-| enableEmailNotifications | true or false | Enable or disable email notifications. |
+| id | id | Any single map can only have 1 input but multiple outputs. Suggest 'in1' for input id. |
+| description | string | Meaningfull description of what the input is. |
+| type | ASCII | In this example we define the input type to be ASCII aka Flat File. |
+| path | string | Path to input folder. Can be a network share providing middleware has permissions. |
+| mask | txt | File extension used to filter files for processing. If blank each type will use a default mask. |
+| inputPattern | nn-nn,nn-nn | This setting is only appropriate for the ASCII type. It consists of column<br>start and stop positions.|
+| pollingInterval | nnnn | Frequency in milliseconds to check for input files. |
+| XLST | string | Filename of the Style Sheet to use. Only the filename. Path will default. |
 
 ### Output
 | Element | Value | Description |
