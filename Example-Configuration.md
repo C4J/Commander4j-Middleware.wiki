@@ -110,6 +110,22 @@ The above is the XSLT style sheet that we are going to use to define how the out
 ````xml
 <xsl:template match='data'>
 ````
+This line is used to select the intermediate in memory version of the data.
+
+````xml
+<test>
+     <xsl:apply-templates select="row"/>
+</test>
+````
+This creates the root element of the output which we are going to call "test" and then calls a template for each input row.
+
+````xml
+<xsl:template match='row'>
+      <barcode><xsl:value-of select='col[1]'/>-<xsl:value-of select='col[2]'/></barcode>
+</xsl:template>
+````
+If you recall from the input definition we are extracting 2 colums of data from the input file which were defined by the <inputPattern>
+This statement combines the values of the columns in memory and puts a - delimiter between them. As the input map only read 2 columns into memory they are referenced as [1] and [2] in this step.
 
 # Email
 **email.xml**
