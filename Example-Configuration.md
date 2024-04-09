@@ -2,6 +2,8 @@ The middlware application is predominatly a backgroud service which does not hav
 
 This page will show the basic set of files required to perform a simple message transformation. In this example we will take a flat ascii text file and parse it so that 2 of the columns of date are combined and put into an xml document.
 
+The config.xml file shown below is found in the <install folder>/xml folder. This example contains only 1 map (transformation) but there is no limit and you can configure a single instance of the program to perform multiple operations which run concurrenly in different background tasks (threads).
+
 ## config.xml
 ````xml
 <?xml version="1.0" encoding="UTF-8"?>
