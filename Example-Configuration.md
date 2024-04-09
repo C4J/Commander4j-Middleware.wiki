@@ -37,13 +37,17 @@ The config.xml file shown below is found in the <install folder>/xml folder. Thi
 </config>
 ````
 
-### logpath
-### XSLTPath
-### logArchiveRetentionDays
-### retryOpenFileCount
-### retryOpenFileDelay
-### enableEmailNotifications
-### statusReportTime
+| Element | Value | Description |
+| - |- | :- |
+| logpath | Blank or Path | Specifies where log files are saved - leave blank for default. |
+| XSLTPath | Blank or Path | Specified where XSTL (Style Sheets) used for xml transformations are located. |
+| logArchiveRetentionDays | nnn | Number of days to keep log files before automatically deleting them. |
+| retryOpenFileCount | My Company | Text that you want to appear at the top of reports. |
+| retryOpenFileDelay | Restricted | Deprecated - no longer used. Now held in Material Master record. |
+| enableEmailNotifications | | Deprecated - no longer used. Help now linked to Wiki pages. |
+
+
+
 
 ## ASCII_to_XML_Example.xsl
 ````xsl
