@@ -53,12 +53,9 @@ Although this example converts from plain text to xml there are many other optio
 ## Map
 | Element | Value | Description |
 | - |- | :- |
-| map id | Blank or Path | Specifies where log files are saved - leave blank for default. |
-| map enabled | Blank or Path | Specified where XSTL (Style Sheets) used for xml transformations are located. |
-| map description | nnn | Number of days to keep log files before automatically deleting them. |
-| retryOpenFileCount | nnn | How many times should the program attempt to gain exclusive access to a file before returning an error. |
-| retryOpenFileDelay | nnn (milliseconds) | How long to wait before retrying a file operation. |
-| enableEmailNotifications | true or false | Enable or disable email notifications. |
+| map id | Unique ID | Simple ID which you want to use for the Map. |
+| map enabled | Y or N | Simple way to enable or disable a map without having to delete it. Middleware needs to be restarted after changing. |
+| map description | string | Description of what the map does. |
 
 ### Input
 | Element | Value | Description |
