@@ -6,7 +6,7 @@ The config.xml file shown below is found in the <install folder>/xml folder. Thi
 
 Although this example converts from plain text to xml there are many other options which will be covered elsewhere in the wiki.
 
-## config.xml
+# config.xml
 ````xml
 <?xml version="1.0" encoding="UTF-8"?>
 <config description="c4jMiddleware Example">
@@ -39,7 +39,7 @@ Although this example converts from plain text to xml there are many other optio
 </config>
 ````
 
-**Header**
+## Header
 | Element | Value | Description |
 | - |- | :- |
 | logpath | Blank or Path | Specifies where log files are saved - leave blank for default. |
@@ -49,7 +49,7 @@ Although this example converts from plain text to xml there are many other optio
 | retryOpenFileDelay | nnn (milliseconds) | How long to wait before retrying a file operation. |
 | enableEmailNotifications | true or false | Enable or disable email notifications. |
 
-**Map**
+## Map
 | Element | Value | Description |
 | - |- | :- |
 | map id | Blank or Path | Specifies where log files are saved - leave blank for default. |
@@ -59,7 +59,7 @@ Although this example converts from plain text to xml there are many other optio
 | retryOpenFileDelay | nnn (milliseconds) | How long to wait before retrying a file operation. |
 | enableEmailNotifications | true or false | Enable or disable email notifications. |
 
-**Input**
+### Input
 | Element | Value | Description |
 | - |- | :- |
 | map id | Blank or Path | Specifies where log files are saved - leave blank for default. |
@@ -69,7 +69,7 @@ Although this example converts from plain text to xml there are many other optio
 | retryOpenFileDelay | nnn (milliseconds) | How long to wait before retrying a file operation. |
 | enableEmailNotifications | true or false | Enable or disable email notifications. |
 
-**Output**
+### Output
 | Element | Value | Description |
 | - |- | :- |
 | map id | Blank or Path | Specifies where log files are saved - leave blank for default. |
@@ -79,7 +79,7 @@ Although this example converts from plain text to xml there are many other optio
 | retryOpenFileDelay | nnn (milliseconds) | How long to wait before retrying a file operation. |
 | enableEmailNotifications | true or false | Enable or disable email notifications. |
 
-## ASCII_to_XML_Example.xsl
+# ASCII_to_XML_Example.xsl
 ````xsl
 <?xml version="1.0" encoding="UTF-8"?>
 <xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
@@ -106,7 +106,7 @@ Although this example converts from plain text to xml there are many other optio
 </xsl:stylesheet>
 ````
 
-## email.xml
+# email.xml
 ````xml
 <?xml version="1.0" encoding="UTF-8"?>
 <emailSettings>
@@ -149,7 +149,7 @@ Although this example converts from plain text to xml there are many other optio
 
 </emailSettings>
 ````
-## Sample Input File
+# Example Input File
 ````text
 1232     ABCB    5676    EFGF
 1233     ABCC    5677    EFGG
@@ -163,7 +163,7 @@ Although this example converts from plain text to xml there are many other optio
 1241     ABCK    5685    EFGO
 ````
 
-## Generated Output File
+# Example Output File
 ````xml
 <?xml version="1.0" encoding="UTF-8"?>
 <test>
