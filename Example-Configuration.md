@@ -59,6 +59,26 @@ Although this example converts from plain text to xml there are many other optio
 | retryOpenFileDelay | nnn (milliseconds) | How long to wait before retrying a file operation. |
 | enableEmailNotifications | true or false | Enable or disable email notifications. |
 
+**Input**
+| Element | Value | Description |
+| - |- | :- |
+| map id | Blank or Path | Specifies where log files are saved - leave blank for default. |
+| map enabled | Blank or Path | Specified where XSTL (Style Sheets) used for xml transformations are located. |
+| map description | nnn | Number of days to keep log files before automatically deleting them. |
+| retryOpenFileCount | nnn | How many times should the program attempt to gain exclusive access to a file before returning an error. |
+| retryOpenFileDelay | nnn (milliseconds) | How long to wait before retrying a file operation. |
+| enableEmailNotifications | true or false | Enable or disable email notifications. |
+
+**Output**
+| Element | Value | Description |
+| - |- | :- |
+| map id | Blank or Path | Specifies where log files are saved - leave blank for default. |
+| map enabled | Blank or Path | Specified where XSTL (Style Sheets) used for xml transformations are located. |
+| map description | nnn | Number of days to keep log files before automatically deleting them. |
+| retryOpenFileCount | nnn | How many times should the program attempt to gain exclusive access to a file before returning an error. |
+| retryOpenFileDelay | nnn (milliseconds) | How long to wait before retrying a file operation. |
+| enableEmailNotifications | true or false | Enable or disable email notifications. |
+
 ## ASCII_to_XML_Example.xsl
 ````xsl
 <?xml version="1.0" encoding="UTF-8"?>
