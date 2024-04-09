@@ -37,6 +37,10 @@ The config.xml file shown below is found in the <install folder>/xml folder. Thi
 </config>
 ````
 
+### logpath
+### XSLTPath
+
+
 ## ASCII_to_XML_Example.xsl
 ````xsl
 <?xml version="1.0" encoding="UTF-8"?>
