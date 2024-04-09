@@ -39,6 +39,7 @@ Although this example converts from plain text to xml there are many other optio
 </config>
 ````
 
+**Header**
 | Element | Value | Description |
 | - |- | :- |
 | logpath | Blank or Path | Specifies where log files are saved - leave blank for default. |
@@ -48,6 +49,15 @@ Although this example converts from plain text to xml there are many other optio
 | retryOpenFileDelay | nnn (milliseconds) | How long to wait before retrying a file operation. |
 | enableEmailNotifications | true or false | Enable or disable email notifications. |
 
+**Map**
+| Element | Value | Description |
+| - |- | :- |
+| logpath | Blank or Path | Specifies where log files are saved - leave blank for default. |
+| XSLTPath | Blank or Path | Specified where XSTL (Style Sheets) used for xml transformations are located. |
+| logArchiveRetentionDays | nnn | Number of days to keep log files before automatically deleting them. |
+| retryOpenFileCount | nnn | How many times should the program attempt to gain exclusive access to a file before returning an error. |
+| retryOpenFileDelay | nnn (milliseconds) | How long to wait before retrying a file operation. |
+| enableEmailNotifications | true or false | Enable or disable email notifications. |
 
 ## ASCII_to_XML_Example.xsl
 ````xsl
