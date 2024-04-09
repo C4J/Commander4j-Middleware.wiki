@@ -124,7 +124,7 @@ This creates the root element of the output which we are going to call "test" an
       <barcode><xsl:value-of select='col[1]'/>-<xsl:value-of select='col[2]'/></barcode>
 </xsl:template>
 ````
-If you recall from the input definition we are extracting 2 colums of data from the input file which were defined by the <inputPattern>
+If you recall from the input definition we are extracting 2 colums of data from the input file which were defined by the `<inputPattern>`
 This statement combines the values of the columns in memory and puts a - delimiter between them. As the input map only read 2 columns into memory they are referenced as [1] and [2] in this step.
 
 # Email
