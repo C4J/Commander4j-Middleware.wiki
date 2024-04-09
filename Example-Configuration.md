@@ -152,7 +152,7 @@ Although this example converts from plain text to xml there are many other optio
 
 </emailSettings>
 ````
-# Example Input File
+# Example Input
 ````text
 1232     ABCB    5676    EFGF
 1233     ABCC    5677    EFGG
@@ -166,7 +166,7 @@ Although this example converts from plain text to xml there are many other optio
 1241     ABCK    5685    EFGO
 ````
 
-# Example Output File
+# Example Output
 ````xml
 <?xml version="1.0" encoding="UTF-8"?>
 <test>
