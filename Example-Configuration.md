@@ -135,7 +135,8 @@ Although this example converts from plain text to xml there are many other optio
 
 ## Generated Output File
 ````xml
-<?xml version="1.0" encoding="UTF-8"?><test>
+<?xml version="1.0" encoding="UTF-8"?>
+<test>
    <barcode>1232-5676</barcode>
    <barcode>1233-5677</barcode>
    <barcode>1234-5678</barcode>
