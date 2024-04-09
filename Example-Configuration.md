@@ -47,7 +47,7 @@ Although this example converts from plain text to xml there are many other optio
 | XSLTPath | Blank or Path | Specified where XSTL (Style Sheets) used for xml transformations are located. |
 | logArchiveRetentionDays | nnn | Number of days to keep log files before automatically deleting them. |
 | retryOpenFileCount | nnn | How many times should the program attempt to gain exclusive access to a file before returning an error. |
-| retryOpenFileDelay | nnn (milliseconds) | How long to wait before retrying a file operation. |
+| retryOpenFileDelay | nnnn | How long to wait before retrying a file operation in milliseconds. |
 | enableEmailNotifications | true or false | Enable or disable email notifications. |
 
 ## Map
