@@ -205,3 +205,19 @@ In the above example input file which has no purspose/meaning other than to illu
 The above shows the output from the middleware transformation. Columns 1 and 3 of the flat file have been extracted and then combined with a "-" between them before writing to the output. Again - there is no significant purpose or meaning to this example, it just illustrates what can be done.
 
 Note that there are more than ASCII and XML types and you can change both input and output types.
+
+# Logs and Debug information.
+
+When a file is processed by middleware a number of log files will be created which show the intermediate stages for the message processing. The filenames for these log messages are composed of the date and time followed by the message type and original input filename.
+
+````text
+2024_04_09_18_46_46_700 INPUT_BACKUP_ASCII GEN ASCII File Fixed Column 1.txt
+2024_04_09_18_46_46_716 INPUT_IMPORTED_ASCII_in1_GEN ASCII File Fixed Column 1.txt.xml
+2024_04_09_18_46_46_757 INPUT_TRANSFORMED_ASCII_in1_GEN ASCII File Fixed Column 1.txt.xml
+````
+
+The above directory listing shows 3 files related to the processing of this sample message.
+`2024_04_09_18_46_46_700 INPUT_BACKUP_ASCII GEN ASCII File Fixed Column 1.txt` is a unmodified backup of the original input file.
+`2024_04_09_18_46_46_716 INPUT_IMPORTED_ASCII_in1_GEN ASCII File Fixed Column 1.txt.xml` shows the intermidiate stage of the file in which the flat ascii text file has been converted into a XML file which the XSLT Style Sheet can use as input.
+`2024_04_09_18_46_46_757 INPUT_TRANSFORMED_ASCII_in1_GEN ASCII File Fixed Column 1.txt.xml` is a copy of the ouput file generated.
+
