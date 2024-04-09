@@ -224,3 +224,50 @@ $\color{yellow}{\textsf{2024-04-09-18-46-46-716 INPUT-IMPORTED-ASCII-in1-GEN ASC
 <br><br>
 $\color{yellow}{\textsf{2024-04-09-18-46-46-757 INPUT-TRANSFORMED-ASCII-in1-GEN ASCII File Fixed Column 1.txt.xml}}$<br>is a copy of the ouput file generated.
 
+# Intermediate Stage
+**2024_04_09_18_46_46_716 INPUT_IMPORTED_ASCII_in1_GEN ASCII File Fixed Column 1.txt.xml**
+````xml
+<?xml version="1.0" encoding="UTF-8"?>
+<data cols="2" filename="GEN ASCII File Fixed Column 1.txt" rows="10" type="ASCII">
+    <row id="1">
+        <col id="1">1232</col>
+        <col id="2">5676</col>
+    </row>
+    <row id="2">
+        <col id="1">1233</col>
+        <col id="2">5677</col>
+    </row>
+    <row id="3">
+        <col id="1">1234</col>
+        <col id="2">5678</col>
+    </row>
+    <row id="4">
+        <col id="1">1235</col>
+        <col id="2">5679</col>
+    </row>
+    <row id="5">
+        <col id="1">1236</col>
+        <col id="2">5680</col>
+    </row>
+    <row id="6">
+        <col id="1">1237</col>
+        <col id="2">5681</col>
+    </row>
+    <row id="7">
+        <col id="1">1238</col>
+        <col id="2">5682</col>
+    </row>
+    <row id="8">
+        <col id="1">1239</col>
+        <col id="2">5683</col>
+    </row>
+    <row id="9">
+        <col id="1">1240</col>
+        <col id="2">5684</col>
+    </row>
+    <row id="10">
+        <col id="1">1241</col>
+        <col id="2">5685</col>
+    </row>
+</data>
+````
