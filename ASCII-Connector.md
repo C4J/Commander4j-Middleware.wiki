@@ -21,6 +21,9 @@ The ASCII Connector can be used for input and output.
         </output>
     </map>
 ````
+The unique setting which is important above is the `<inputPattern>1-4,18-21</inputPattern>`. This determines the columns within the input file which are to be read into memory and optionally processed by the XSLT Style Sheet.
+
+The above scenario is documented in some detail within the [[Example Configuration]] page.
 
 ## ASCII Output Configuration
 ````xml
