@@ -1,2 +1,3 @@
 * [[Overview]]
+* [[Installation]]
 * [[Example Configuration]]
