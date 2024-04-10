@@ -95,7 +95,8 @@ There are some functions used in the code above which are defined within the mid
 
 Lets work through the sample files to understand what is happening here.
 
-Sample XML Input File (Commander4j Production Declaration message)
+### Sample XML Input File (Commander4j Production Declaration message)
+GEN C4J Prod Dec to ASCII Flat File 1.xml
 ````xml
 <?xml version="1.0" encoding="UTF-8"?>
 <message>
