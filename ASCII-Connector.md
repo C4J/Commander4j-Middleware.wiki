@@ -74,7 +74,7 @@ C4J_PRODDEC_XML_to_ASCII_Flat_File.xsl
 </xsl:stylesheet>
 ````
 
-The above style sheet creates a intermediate XML file which is then passed to the ASCII connector to write the flat file. 
+The above style sheet creates a intermediate XML file which is then passed to the ASCII connector to write the flat file. It is important to match the number of columns extracted with the XSL to the number of columns defined in the output connector.
 
 Lets work through the sample files to understand what is happening here.
 
@@ -122,8 +122,11 @@ GEN C4J Prod Dec to ASCII Flat File 1.xml
    </row>
 </data>
 ````
+When the XSL executed against the input XML the above intermediate file is created. This is then passed to the output connector which matches the data found in the xml above to the column definitions.
+
 ## Output ASCII
 ````text
 20725187   43170672   5616
 ````
+This is the output from the transformation.
 
