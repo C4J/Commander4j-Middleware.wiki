@@ -2,7 +2,7 @@ See [[Example Configuration]] for more information on the ASCII Input option.
 
 The ASCII Connector can be used for input and output.
 
-## ASCII Input Configuration
+# ASCII Input Configuration
 ````xml
     <map id="map408" enabled="Y" description="GEN ASCII File Fixed Column to XML">
         <input id="in1" description="Read ASCII Flat File">
@@ -25,7 +25,7 @@ The unique setting which is important above is the `<inputPattern>1-4,18-21</inp
 
 The above scenario is documented in some detail within the [[Example Configuration]] page.
 
-## ASCII Output Configuration
+# ASCII Output Configuration
 ````xml
     <map id="map412" enabled="Y" description="GEN XML to ASCII Flat File">
         <input id="in1" description="Read XML File">
@@ -95,7 +95,7 @@ There are some functions used in the code above which are defined within the mid
 
 Lets work through the sample files to understand what is happening here.
 
-### Sample XML Input File (Commander4j Production Declaration message)
+## Sample XML Input File (Commander4j Production Declaration message)
 GEN C4J Prod Dec to ASCII Flat File 1.xml
 ````xml
 <?xml version="1.0" encoding="UTF-8"?>
