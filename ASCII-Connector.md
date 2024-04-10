@@ -93,7 +93,7 @@ C4J_PRODDEC_XML_to_ASCII_Flat_File.xsl
 
 The above style sheet creates a intermediate XML file which is then passed to the ASCII connector to write the flat file. 
 
-There are some functions used in the code above which are defined within the middleware java library as external routines. These are defined in the [[XSLT External Functions]] page.
+There are some functions used in the code above which are defined within the middleware java library as external routines. These are defined in the [[XSLT External Functions]] page. They are there just for formatting the data and not specifically needed for the connector to work.
 
 Lets work through the sample files to understand what is happening here.
 
