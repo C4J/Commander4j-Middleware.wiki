@@ -1,3 +1,4 @@
+See [[Example Configuration]] for more information on the ASCII Input option.
 
 ````xml
     <map id="map408" enabled="Y" description="GEN ASCII File Fixed Column to XML">
