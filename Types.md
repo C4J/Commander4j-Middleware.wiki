@@ -3,6 +3,8 @@
 ### CSV
 ### EMAIL
 ### IDOC
+### PDF_PRINT
+### RAW
 ### XML
 
 
@@ -10,4 +12,7 @@
 ### ASCII
 ### CSV
 ### EMAIL
+### PDF_PRINT
+### RAW
+### SOCKET
 ### XML
