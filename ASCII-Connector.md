@@ -121,19 +121,12 @@ GEN C4J Prod Dec to ASCII Flat File 1.xml
    <row id="1">
       <col id="1">20725187</col>
       <col id="2">43170672</col>
-      <col id="3">Self Sealing Stem Bolt Small</col>
-      <col id="4">5616</col>
-      <col id="5">London</col>
-      <col id="6">01-Aug-2016</col>
-      <col id="7">6214093310</col>
-      <col id="8">350001615021853044</col>
-      <col id="9">31-Aug-2018</col>
-      <col id="10">734</col>
-      <col id="11">0001</col>
-      <col id="12">31-Aug-2018</col>
-      <col id="13">01-Aug-2016</col>
-      <col id="14"/>
-      <col id="15">502185304</col>
+      <col id="3">5616</col>
    </row>
 </data>
 ````
+## Output ASCII
+````text
+20725187   43170672   5616
+````
+
