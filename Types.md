@@ -1,5 +1,5 @@
 # Input
-### ASCII
+### [[ASCII|ASCII Input Configuration]]
 ### CSV
 ### EMAIL
 ### IDOC
