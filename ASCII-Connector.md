@@ -45,7 +45,7 @@ The above scenario is documented in some detail within the [[Example Configurati
     </map>
 ````
 
-The output connector is very similar to configure and in this example we use a XSL file called to create a Flat ASCII file from a standard Commander4j XML message. The XSL source in this example looks like this.
+The output connector is very similar to configure and in this example we use a XSL file called to create a Flat ASCII file from a standard Commander4j XML message. The XSL source in this example looks like this. In this scenario we want to extract and export the order, material and quantity from the xml and write to a flat ascii file. We are going to write the data to 3 column ranges define in `<outputPattern>1-10,12-21,23-32</outputPattern>`
 
 ## Sample XSL File
 C4J_PRODDEC_XML_to_ASCII_Flat_File.xsl
@@ -65,25 +65,9 @@ C4J_PRODDEC_XML_to_ASCII_Flat_File.xsl
 	<xsl:template match="message/messageData/productionDeclaration">
 		<data cols="15" rows="1" type="CSV">
 		<row id="1">
-
-			<col id="1"><xsl:value-of select="processOrder"/></col>
+		        <col id="1"><xsl:value-of select="processOrder"/></col>
 			<col id="2"><xsl:value-of select="material"/></col>
-			<col id="3"><xsl:value-of select="c4j_XSLT_Ext:removeCommas(description)"/></col>
-			<col id="4"><xsl:value-of select="floor(number(productionQuantity))"/></col>
-			<col id="5"><xsl:value-of select='name' /></col>
-			
-			<col id="6"><xsl:value-of select="c4j_XSLT_Ext:formatDate(productionDate, 'yyyy-MM-dd''T''HH:mm', 'dd-MMM-yyyy')"/></col>
-			<col id="7"><xsl:value-of select="batch"/></col>
-			<col id="8"><xsl:value-of select="SSCC"/></col>
-			<col id="9"><xsl:value-of select="c4j_XSLT_Ext:formatDate(expiryDate, 'yyyy-MM-dd''T''HH:mm', 'dd-MMM-yyyy')" /></col>
-			
-			<col id="10"><xsl:value-of select="warehouse"/></col>
-			
-			<col id="11"><xsl:value-of select="storageLocation"/></col>
-			<col id="12"><xsl:value-of select="c4j_XSLT_Ext:formatDate(expiryDate, 'yyyy-MM-dd''T''HH:mm', 'dd-MMM-yyyy')" /></col>
-			<col id="13"><xsl:value-of select="c4j_XSLT_Ext:formatDate(productionDate, 'yyyy-MM-dd''T''HH:mm', 'dd-MMM-yyyy')"/></col>
-			<col id="14"><xsl:value-of select="old_code"/></col>
-			<col id="15"><xsl:value-of select="c4j_XSLT_Ext:subString($sscc, 8, 9)"/></col>
+			<col id="3"><xsl:value-of select="productionQuantity"/></col>
 		</row>
 		</data>			
 	</xsl:template>
@@ -116,23 +100,11 @@ GEN C4J Prod Dec to ASCII Flat File 1.xml
             <requiredResource>P2VK1112</requiredResource>
             <material>43170672</material>
             <description>Self Sealing Stem Bolt Small</description>
-            <old_code/>
-            <ean>07613032213848</ean>
-            <variant>00</variant>
             <status>Unrestricted</status>
             <batch>6214093310</batch>
             <batchStatus>Restricted</batchStatus>
             <expiry_Mode>BATCH</expiry_Mode>
             <expiryDate>2018-08-31T00:00:00</expiryDate>
-            <location>LONDON</location>
-            <name>London</name>
-            <gln>5000161800292</gln>
-            <plant>0983</plant>
-            <warehouse>784</warehouse>
-            <storageLocation>0001</storageLocation>
-            <storageSection/>
-            <storageBin>DESPATCH</storageBin>
-            <storageType>PRO</storageType>
             <productionQuantity>5616.000</productionQuantity>
             <productionUOM>EA</productionUOM>
             <confirmed>Y</confirmed>
