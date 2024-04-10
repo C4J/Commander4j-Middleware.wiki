@@ -113,7 +113,7 @@ GEN C4J Prod Dec to ASCII Flat File 1.xml
             <recipe>100000000028949253</recipe>
             <requiredResource>P2VK1112</requiredResource>
             <material>43170672</material>
-            <description>GOURMET PERLE GiJ Turkey BSt 85g XB</description>
+            <description>Self Sealing Stem Bolt Small</description>
             <old_code/>
             <ean>07613032213848</ean>
             <variant>00</variant>
