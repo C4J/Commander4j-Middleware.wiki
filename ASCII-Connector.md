@@ -1,5 +1,7 @@
 See [[Example Configuration]] for more information on the ASCII Input option.
 
+The ASCII Connector can be used for input and output.
+
 ````xml
     <map id="map408" enabled="Y" description="GEN ASCII File Fixed Column to XML">
         <input id="in1" description="Read ASCII Flat File">
