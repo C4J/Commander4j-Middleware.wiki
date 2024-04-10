@@ -124,11 +124,11 @@ GEN C4J Prod Dec to ASCII Flat File 1.xml
             <batchStatus>Restricted</batchStatus>
             <expiry_Mode>BATCH</expiry_Mode>
             <expiryDate>2018-08-31T00:00:00</expiryDate>
-            <location>WISBECH</location>
-            <name>Wisbech</name>
+            <location>LONDON</location>
+            <name>London</name>
             <gln>5000161800292</gln>
-            <plant>0933</plant>
-            <warehouse>734</warehouse>
+            <plant>0983</plant>
+            <warehouse>784</warehouse>
             <storageLocation>0001</storageLocation>
             <storageSection/>
             <storageBin>DESPATCH</storageBin>
