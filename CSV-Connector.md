@@ -24,9 +24,8 @@ The CSV input connector uses the OpenCSV library and requires very little config
 
 In the `<csvOptions>separator=,^quote="</csvOptions>` element you will see that 2 values are set, **separator** and **quote**. These 2 settings are separated by a delimiter which happens to be **^** in this example. However if by some unfortunate coincedence your CSV file uses that character as a value separater then you might need to use a different delimited in the configuration - which is where the `<optionDelimeter>^</optionDelimeter>` can be used.
 
-<optionDelimeter>^</optionDelimeter>
-<csvOptions>separator=,^quote="</csvOptions>
 
+<img width="417" alt="delimiter" src="https://github.com/C4J/Commander4j-Middleware/assets/20553038/60250a6d-781b-49e5-9ad3-0599ae7d91c1">
 
 # CSV Output Configuration
 ````xml 
