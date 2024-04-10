@@ -89,5 +89,5 @@ The output connector is very similar to configure and in this example we use a X
 </xsl:stylesheet>
 ````
 
-The above style sheet creates a intermediate XML file which is then passed to the ASCII connector to write the flat file.
+The above style sheet creates a intermediate XML file which is then passed to the ASCII connector to write the flat file. There are some functions used in the code above which are defined within the middleware java library as external routines. These are defined in the [[XSLT External Functions]] page.
 
