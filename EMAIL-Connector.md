@@ -55,6 +55,10 @@ The email addressed associated with the emailListID are held in the email.xml co
         <toAddressList>dummy@gmail.com</toAddressList>
     </distributionList>
 
+    <distributionList id="PDF" enabled="Y" maxFrequencyMins="5">
+        <toAddressList>dummy@gmail.com</toAddressList>
+    </distributionList>
+
 </emailSettings>
 ````
 
