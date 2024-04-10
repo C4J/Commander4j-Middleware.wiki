@@ -60,3 +60,18 @@ The email addressed associated with the emailListID are held in the email.xml co
 
 You will see there are several `distributionList` entries above and you can create new ones if you want. Each section has the following attributes.
 
+Some of these lists have a "standard" purpose and should not be deleted or renamed.
+
+**Monitor** is used to send daily statistics on the number of messages processed. It will also email you to say if the Middleware service stops or starts.
+
+**Error** - as it's name suggests will inform you of any errors encountered, such as a network share becoming unavailable.
+
+### Distribution List Settings
+| Element | Value | Description |
+| - |- | :- |
+| id | id | A identification which can be used in a mapping file. The email.xml can have multiple distribution lists but each one must have a unique id.|
+| description | string | Meaningfull description of what the distribution list is for. |
+| enabled | Y or N | A simple way to disable or enable a list. |
+| maxFrequencyMins | nnn | Number of minutes between identical emails. This can prevent or limit the number of emails which can be sent due to a persistent error condition. |
+| toAddressList | email | Email addresses separated with a comma |
+
