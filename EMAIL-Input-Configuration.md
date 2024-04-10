@@ -1,5 +1,5 @@
-``xml
-    <map id="map422" enabled="Y" description="Email Send PDF">
+````xml
+    <map id="map02" enabled="Y" description="Email Send PDF">
         <input id="in1" description="Read File">
             <type>EMAIL</type>
             <mask>pdf</mask>
@@ -14,4 +14,4 @@
             <emailListID>PDF</emailListID>
         </output>
     </map>
-``
+````
