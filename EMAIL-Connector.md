@@ -24,7 +24,7 @@ The way the system works is that you specify a folder and file type (mask) that 
 
 Rather than putting email addresses in the middleware config directly the output map lets you specify a distribution list  `<emailListID>PDF</emailListID>`
 
-The email addressed associated with the emailListID are held in the email.xml configuration file. 
+The email addressed associated with the emailListID are held in the email.xml configuration file. See [[Email Configuration]] for additional information on this file.
 
 ````xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -57,3 +57,6 @@ The email addressed associated with the emailListID are held in the email.xml co
 
 </emailSettings>
 ````
+
+You will see there are several `distributionList` entries above and you can create new ones if you want. Each section has the following attributes.
+
