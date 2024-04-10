@@ -1,7 +1,7 @@
 # Input
 ### [[ASCII|ASCII Input Configuration]]
 ### CSV
-### EMAIL
+### [[EMAIL|EMAIL Input Configuration]]
 ### IDOC
 ### PDF_PRINT
 ### RAW
