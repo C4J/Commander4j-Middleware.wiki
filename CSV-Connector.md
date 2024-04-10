@@ -20,6 +20,9 @@
     </map>
 ````
 
+The CSV input connector uses the OpenCSV library and requires very little configuration. The are a pair of settings which you should review             `<optionDelimeter>^</optionDelimeter>` and `<csvOptions>separator=,^quote="</csvOptions>`
+
+
 # CSV Output Configuration
 ````xml 
     <map id="map211i" enabled="Y"
