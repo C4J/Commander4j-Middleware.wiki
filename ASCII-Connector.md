@@ -141,3 +141,27 @@ GEN C4J Prod Dec to ASCII Flat File 1.xml
     </messageData>
 </message>
 ````
+
+## Intermediate XML (result of appling XSL to input XML message)
+````xml
+<?xml version="1.0" encoding="UTF-8"?>
+<data cols="15" rows="1" type="CSV">
+   <row id="1">
+      <col id="1">20725187</col>
+      <col id="2">43170672</col>
+      <col id="3">Self Sealing Stem Bolt Small</col>
+      <col id="4">5616</col>
+      <col id="5">London</col>
+      <col id="6">01-Aug-2016</col>
+      <col id="7">6214093310</col>
+      <col id="8">350001615021853044</col>
+      <col id="9">31-Aug-2018</col>
+      <col id="10">734</col>
+      <col id="11">0001</col>
+      <col id="12">31-Aug-2018</col>
+      <col id="13">01-Aug-2016</col>
+      <col id="14"/>
+      <col id="15">502185304</col>
+   </row>
+</data>
+````
