@@ -60,10 +60,9 @@ C4J_PRODDEC_XML_to_ASCII_Flat_File.xsl
 	<xsl:output encoding="UTF-8" indent='yes' method="xml" />
 	<xsl:strip-space  elements="*"/>
 	<xsl:template match="text() | @*"/>
-	<xsl:variable name="sscc" select="/message/messageData[1]/productionDeclaration[1]/SSCC"/>
 
 	<xsl:template match="message/messageData/productionDeclaration">
-		<data cols="15" rows="1" type="CSV">
+		<data cols="3" rows="1" type="CSV">
 		<row id="1">
 		        <col id="1"><xsl:value-of select="processOrder"/></col>
 			<col id="2"><xsl:value-of select="material"/></col>
