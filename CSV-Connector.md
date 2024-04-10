@@ -22,20 +22,24 @@
 
 # CSV Output Configuration
 ````xml 
-   <map id="map403" enabled="Y" description="GEN Comma Separated Variables">
-        <input id="in1" description="Read GEN Comma Separated Variables">
-            <type>CSV</type>
-            <path>./interface/input/403 (GEN Comma Separated Variables)</path>
+    <map id="map211i" enabled="Y"
+        description="Commander4j Production Declaration to CSV">
+        <input id="in1" description="Read C4J XML File">
+            <type>XML</type>
+            <path>./interface/input/C4J Production Declaration</path>
             <mask/>
             <pollingInterval>1000</pollingInterval>
-            <XSLT>CSV_to_XML_Example.xsl</XSLT>
-            <optionDelimeter>^</optionDelimeter>
-            <csvOptions>separator=,^quote="</csvOptions>
+            <XSLT>C4J_PRODDEC_XML_to_CSV.xsl</XSLT>
         </input>
 
-        <output id="out1" enabled="Y" description="Write XML Example">
-            <path>./interface/output/403 (GEN XML)</path>
-            <type>XML</type>
+        <output id="out1" enabled="Y" description="Write CSV">
+            <path>./interface/output/CSV Output</path>
+            <type>CSV</type>
+            <optionDelimeter>^</optionDelimeter>
+            <csvOptions>separator=,^quote=none</csvOptions>
+            <outputFileExtension>csv</outputFileExtension>
+            <prefix>X</prefix>
+            <use83GUID>Y</use83GUID>
             <XSLT/>
         </output>
     </map>
