@@ -1,18 +1,8 @@
 # Input
-### [[ASCII|ASCII Input Configuration]]
+### [[ASCII|ASCII Connector]]
 ### CSV
-### [[EMAIL|EMAIL Input Configuration]]
+### [[EMAIL|EMAIL Connector]]
 ### IDOC
 ### PDF_PRINT
 ### RAW
-### XML
-
-
-# Output
-### ASCII
-### CSV
-### EMAIL
-### PDF_PRINT
-### RAW
-### SOCKET
 ### XML
