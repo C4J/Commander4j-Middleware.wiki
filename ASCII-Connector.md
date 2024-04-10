@@ -20,3 +20,22 @@ The ASCII Connector can be used for input and output.
         </output>
     </map>
 ````
+
+````xml
+    <map id="map412" enabled="Y" description="GEN XML to ASCII Flat File">
+        <input id="in1" description="Read XML File">
+            <type>XML</type>
+            <path>./interface/input/412 (GEN C4J Prod Dec to ASCII Flat File)</path>
+            <mask/>
+            <pollingInterval>1000</pollingInterval>
+            <XSLT>C4J_PRODDEC_XML_to_ASCII_Flat_File.xsl</XSLT>
+        </input>
+
+        <output id="out1" enabled="Y" description="Write ASCII File">
+            <path>./interface/output/412 (GEN ASCII Fix Column)</path>
+            <type>ASCII</type>
+            <outputPattern>1-10,12-21,23-32</outputPattern>
+            <XSLT/>
+        </output>
+    </map>
+````
