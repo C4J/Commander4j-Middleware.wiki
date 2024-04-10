@@ -51,3 +51,15 @@ In the `<csvOptions>separator=,^quote="</csvOptions>` element you will see that 
         </output>
     </map>
 ````
+
+## Header
+| Element | Value | Description |
+| - |- | :- |
+| path | Path | Specifies where output files are saved.|
+| type | CSV | Specify the output file format |
+| optionDelimeter | char | See earlier description. |
+| csvOptions | var=val | See earlier description. |
+| outputFileExtension | Blank or ext | File extension to use for output file. |
+| prefix | String | Option to force all output files to begin with a specific string prefix |
+| use83GUID | Y or N | For backwards compatibility with legacy apps which don't support long filenames. Generates a filename in 8.3 format |
+| XSLT | filename | Not used|
