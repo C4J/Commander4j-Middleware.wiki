@@ -1,0 +1,1 @@
+The application should be downloaded from [Middleware Releases](https://github.com/C4J/Commander4j-Middleware/releases)
