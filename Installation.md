@@ -44,23 +44,28 @@ To configure middlware to run as a service on a Windows computer use the followi
 
 <img width="968" alt="middleware_service0" src="https://github.com/C4J/Commander4j-Middleware/assets/20553038/55755c34-5d20-435f-8353-cb1b11ab63ca">
 <br>
+<br>
 In order to install a windows service you need to run a command from the command prompt with admin permissions. This is a windows requirement.
 
 
 <img width="570" alt="middleware_service1" src="https://github.com/C4J/Commander4j-Middleware/assets/20553038/55256158-f792-49b6-b695-5abbf0d1106f">
 <br>
+<br>
 Windows will ask you if you are sure you want to open the command prompt with admin rights.
-
+<br>
 
 <img width="734" alt="middleware_service2" src="https://github.com/C4J/Commander4j-Middleware/assets/20553038/023f670a-5bce-4734-bd2c-61af2275bb69">
 <br>
+<br>
 When the command prompt has opened you need to change into the folder where you installed the application. Then run the command shown above.
-
+<br>
 
 <img width="968" alt="middleware_service3" src="https://github.com/C4J/Commander4j-Middleware/assets/20553038/ba9978b4-a7f4-49a1-8ea0-11c330924f22">
 <br>
+<br>
 
 <img width="1197" alt="middleware_service4" src="https://github.com/C4J/Commander4j-Middleware/assets/20553038/6cbf2ea9-99bd-4cd5-bc83-8ce4db1bfc0e">
+<br>
 <br>
 
 
