@@ -35,7 +35,7 @@ The email addressed associated with the emailListID are held in the email.xml co
         <property name="mail.smtp.starttls.enable" value="true"/>
         <property name="mail.smtp.host" value="smtp.gmail.com"/>
         <property name="mail.smtp.socketFactory.port" value="465"/>
-        <property name="mail.smtp.user" value="dummye@gmail.com"/>
+        <property name="mail.smtp.user" value="dummy@gmail.com"/>
         <property name="mail.smtp.password" value="esadkdoiidfvtbdi"/>
         <property name="mail.smtp.socketFactory.class" value="javax.net.ssl.SSLSocketFactory"/>
         <property name="mail.smtp.auth" value="true"/>
