@@ -1,3 +1,6 @@
 * [[Overview]]
 * [[Installation]]
+* [[Maps]]
+* [[Connectors]]
+  * [[ASCII]]
 * [[Example Configuration]]
