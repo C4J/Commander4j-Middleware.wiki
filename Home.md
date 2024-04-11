@@ -1,5 +1,6 @@
 * [[Overview]]
 * [[Installation]]
+* [[Example Configuration]]
 * [[Maps]]
 * [[Connectors]]
    * [[ASCII|ASCII Connector]]
@@ -9,4 +10,4 @@
    * [[PDF_PRINT|PDF_PRINT Connector]]
    * [[RAW|RAW Connector]]
    * [[XML|XML Connector]]
-* [[Example Configuration]]
+
