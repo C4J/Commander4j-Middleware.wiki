@@ -36,4 +36,30 @@ The install progress is displayed.
 <br>
 This message will be displayed when the install is complete.
 
+At this point you can run the Middleware GUI application which is just a standard visual status display.
+
+However the middlware application is intended to be an always on backgroud task which just processes messages without any interaction.
+
+To configure middlware to run as a service on a Windows computer use the following steps.
+
+<img width="968" alt="middleware_service0" src="https://github.com/C4J/Commander4j-Middleware/assets/20553038/55755c34-5d20-435f-8353-cb1b11ab63ca">
+<br>
+
+
+<img width="570" alt="middleware_service1" src="https://github.com/C4J/Commander4j-Middleware/assets/20553038/55256158-f792-49b6-b695-5abbf0d1106f">
+<br>
+
+
+<img width="734" alt="middleware_service2" src="https://github.com/C4J/Commander4j-Middleware/assets/20553038/023f670a-5bce-4734-bd2c-61af2275bb69">
+<br>
+
+<img width="968" alt="middleware_service3" src="https://github.com/C4J/Commander4j-Middleware/assets/20553038/ba9978b4-a7f4-49a1-8ea0-11c330924f22">
+<br>
+
+<img width="1197" alt="middleware_service4" src="https://github.com/C4J/Commander4j-Middleware/assets/20553038/6cbf2ea9-99bd-4cd5-bc83-8ce4db1bfc0e">
+<br>
+
+
+
+
 
