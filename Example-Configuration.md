@@ -57,7 +57,7 @@ Although this example converts from plain text to xml there are many other optio
 | enabled | Y or N | Simple way to enable or disable a map without having to delete it.<br>Middleware needs to be restarted after changing. |
 | description | string | Description of what the map does. |
 
-### Input
+### Input Connector
 | Element | Value | Description |
 | - |- | :- |
 | id | id | Any single map can only have 1 input but multiple outputs. Suggest 'in1' for input id. |
@@ -69,7 +69,7 @@ Although this example converts from plain text to xml there are many other optio
 | pollingInterval | nnnn | Frequency in milliseconds to check for input files. |
 | XLST | string | Filename of the Style Sheet to use. Only the filename. Path will default.<br>In some scenarios this can be blank.|
 
-### Output
+### Output Connector
 | Element | Value | Description |
 | - |- | :- |
 | id | id | A map can have more than one output and each output must have a unique id.|
