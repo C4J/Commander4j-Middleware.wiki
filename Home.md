@@ -8,5 +8,5 @@
    * [[IDOC|IDOC Connector]]
    * [[PDF_PRINT|PDF_PRINT Connector]]
    * [[RAW|RAW Connector]]
-   * [[XML|xml Connector]]
+   * [[XML|XML Connector]]
 * [[Example Configuration]]
