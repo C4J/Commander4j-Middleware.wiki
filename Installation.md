@@ -29,7 +29,7 @@ The default installation path is shown. I recommend not installing into the Wind
 <br><br>
 <img width="626" alt="middleware05" src="https://github.com/C4J/Commander4j-Middleware/assets/20553038/09ca6962-4417-40f5-bee0-529e57314c40">
 <br>
-Choose the name for the start menu or accept the default.
+The install progress is displayed.
 
 <br><br>
 <img width="626" alt="middleware06" src="https://github.com/C4J/Commander4j-Middleware/assets/20553038/e040b806-8ca8-42ba-a4bb-30eee7b9309e">
