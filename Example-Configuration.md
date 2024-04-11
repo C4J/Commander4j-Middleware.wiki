@@ -48,7 +48,7 @@ Although this example converts from plain text to xml there are many other optio
 | logArchiveRetentionDays | nnn | Number of days to keep log files before automatically deleting them. |
 | retryOpenFileCount | nnn | How many times should the program attempt to gain exclusive access to a file before returning an error. |
 | retryOpenFileDelay | nnnn | How long to wait before retrying a file operation in milliseconds. |
-| enableEmailNotifications | true or false | Enable or disable email notifications. |
+| enableEmailNotifications | true or false | Enable or disable email notifications. Refer to [[EMAIL Connector]]|
 
 ## Map
 | Element | Value | Description |
