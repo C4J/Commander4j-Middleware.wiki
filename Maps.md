@@ -35,3 +35,5 @@ An example of a map is shown below. In this example the system is configured to 
         </output>
     </map>
 ````
+
+Refer to [[Example Configuration]] for a overview of how maps and connectors work.
