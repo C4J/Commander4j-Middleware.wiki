@@ -5,8 +5,8 @@
    * [[ASCII|ASCII Connector]]
    * [[CSV|CSV Connector]]
    * [[EMAIL|EMAIL Connector]]
-   * IDOC
-   * PDF_PRINT
-   * RAW
-   * XML
+   * [[IDOC|IDOC Connector]]
+   * [[PDF_PRINT|PDF_PRINT Connector]]
+   * [[RAW|RAW Connector]]
+   * [[XML|xml Connector]]
 * [[Example Configuration]]
