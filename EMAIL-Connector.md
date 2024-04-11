@@ -36,7 +36,7 @@ The email addressed associated with the emailListID are held in the email.xml co
         <property name="mail.smtp.host" value="smtp.gmail.com"/>
         <property name="mail.smtp.socketFactory.port" value="465"/>
         <property name="mail.smtp.user" value="dummy@gmail.com"/>
-        <property name="mail.smtp.password" value="esadkdoiidfvtbdi"/>
+        <property name="mail.smtp.password" value="mycomplexpassword"/>
         <property name="mail.smtp.socketFactory.class" value="javax.net.ssl.SSLSocketFactory"/>
         <property name="mail.smtp.auth" value="true"/>
         <property name="mail.smtp.port" value="465"/>
@@ -79,3 +79,56 @@ Some of these lists have a "standard" purpose and should not be deleted or renam
 | maxFrequencyMins | nnn | Number of minutes between identical emails. This can prevent or limit the number of emails which can be sent due to a persistent error condition. |
 | toAddressList | email | Email addresses separated with a comma |
 
+### Example Email Settings
+````xml
+    <!-- SMTP No Authentication Example -->
+    
+    <configuration>
+        <property name="mail.smtp.starttls.enable" value="false"/>
+        <property name="mail.smtp.host" value="smtp.demo.com"/>
+        <property name="mail.smtp.socketFactory.port" value="25"/>
+        <property name="mail.smtp.user" value="demo@email.com"/>
+        <property name="mail.smtp.password" value=""/>
+        <property name="mail.smtp.socketFactory.class" value="javax.net.ssl.SSLSocketFactory"/>
+        <property name="mail.smtp.auth" value="false"/>
+        <property name="mail.smtp.port" value="25"/>
+        <property name="mail.smtp.from" value="demo@email.com"/>
+        <property name="mail.debug" value="true"/>
+    </configuration>
+````    
+
+````xml
+    <!-- Microsoft smtp.live.com Example -->
+    
+    <configuration0>
+        <property name="mail.smtp.auth" value="true"/>
+        <property name="mail.smtp.starttls.enable" value="true"/>
+        <property name="mail.smtp.host" value="smtp.live.com"/>
+        <property name="mail.smtp.socketFactory.port" value="25"/>
+        <property name="mail.smtp.user" value="email@outlook.com"/>
+        <property name="mail.smtp.password" value="mycomplexpassword"/>
+        <property name="mail.smtp.socketFactory.class" value="javax.net.ssl.SSLSocketFactory"/>
+        <property name="mail.smtp.auth" value="true"/>
+        <property name="mail.smtp.port" value="25"/>
+        <property name="mail.smtp.from" value="email@outlook.com"/>
+        <property name="mail.debug" value="true"/>
+    </configuration0>
+````
+
+````xml
+    <!-- Google gmail Example -->
+    
+    <configuration1>
+        <property name="mail.smtp.auth" value="true"/>
+        <property name="mail.smtp.starttls.enable" value="true"/>
+        <property name="mail.smtp.host" value="smtp.gmail.com"/>
+        <property name="mail.smtp.socketFactory.port" value="465"/>
+        <property name="mail.smtp.user" value="email@gmail.com"/>
+        <property name="mail.smtp.password" value="mycomplexpassword"/>
+        <property name="mail.smtp.socketFactory.class" value="javax.net.ssl.SSLSocketFactory"/>
+        <property name="mail.smtp.auth" value="true"/>
+        <property name="mail.smtp.port" value="465"/>
+        <property name="mail.smtp.from" value="email@gmail.com"/>
+        <property name="mail.debug" value="true"/>
+    </configuration1>
+````
