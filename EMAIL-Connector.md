@@ -1,3 +1,5 @@
+# EMAIL Configuration
+**config.xml**
 ````xml
     <map id="map02" enabled="Y" description="Email Send PDF">
         <input id="in1" description="Read File">
