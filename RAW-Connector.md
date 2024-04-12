@@ -6,6 +6,9 @@ The RAW connector bypasses this step and just moves the file.
 
 You might to this if you want to poll and remote file share and move files to a local folder for import into an application without modification.
 
+# RAW Map Configuration
+**config.xml**
+
 ````xml
     <map id="map427" enabled="Y" description="GEN RAW Copy File Only">
         <input id="in1" description="Read RAW Input">
