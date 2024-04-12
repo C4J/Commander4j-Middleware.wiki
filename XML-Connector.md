@@ -103,41 +103,23 @@ This page is not intended to be a tutorial on XML and XSL, there are many resour
   <xsl:template match="message">
 
   <ProductionPerformance>
-  
     <ID><xsl:value-of select="/message/messageRef"/></ID>
-
     <Plant><xsl:value-of select="/message/messageData/productionDeclaration/plant"/></Plant>
-    
     <PublishedDate><xsl:value-of select="$MESSAGEDATE"/></PublishedDate>
-  
     <ProductionRequestID><xsl:value-of select="/message/messageData/productionDeclaration/processOrder"/></ProductionRequestID>
-  
     <Recipe><xsl:value-of select="/message/messageData/productionDeclaration/recipe"/></Recipe>
-      
     <MaterialDefinitionID><xsl:value-of select="/message/messageData/productionDeclaration/material"/></MaterialDefinitionID>
-        
     <MaterialLotID><xsl:value-of select="/message/messageData/productionDeclaration/batch"/></MaterialLotID>
-        
     <MaterialSubLotID>00<xsl:value-of select="/message/messageData/productionDeclaration/SSCC"/></MaterialSubLotID>
-        
     <Plant><xsl:value-of select="/message/messageData/productionDeclaration/plant"/></Plant>
-
     <Warehouse><xsl:value-of select="/message/messageData/productionDeclaration/warehouse"/></Warehouse>
-
     <Type><xsl:value-of select="/message/messageData/productionDeclaration/storageType"/></Type>
-
     <Section><xsl:value-of select="/message/messageData/productionDeclaration/storageSection"/></Section>
- 
     <Bin><xsl:value-of select="/message/messageData/productionDeclaration/storageBin"/></Bin>
-
     <Quantity><xsl:value-of select="/message/messageData/productionDeclaration/productionQuantity"/></Quantity>
-
     <UnitOfMeasure><xsl:value-of select="/message/messageData/productionDeclaration/productionUOM"/></UnitOfMeasure>
-  
   </ProductionPerformance>
-    
   </xsl:template>
-
 </xsl:stylesheet>
 
 ````
