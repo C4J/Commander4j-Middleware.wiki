@@ -66,49 +66,23 @@ This page is not intended to be a tutorial on XML and XSL, there are many resour
 
 # Example Output Document
 ````xml
-<?xml version="1.0" encoding="UTF-8"?><ProductionPerformance xmlns:c4j="http://www.commander4j.com">
+<?xml version="1.0" encoding="UTF-8"?>
+<ProductionPerformance xmlns:c4j="http://www.commander4j.com">
    <ID>12584314</ID>
-   <Location>
-      <EquipmentID>1234</EquipmentID>
-      <EquipmentElementLevel>Site</EquipmentElementLevel>
-   </Location>
+   <Plant>1234</Plant>
    <PublishedDate>2024-04-12T09:39:27</PublishedDate>
-   <ProductionResponse>
-      <ProductionRequestID>20725187</ProductionRequestID>
-      <SegmentResponse>
-         <ID>100000000028949253</ID>
-         <MaterialProducedActual>
-            <MaterialDefinitionID>000000000043170672</MaterialDefinitionID>
-            <MaterialLotID>6214093310</MaterialLotID>
-            <MaterialSubLotID>00000000000000000123</MaterialSubLotID>
-            <Location>
-               <EquipmentID>1234</EquipmentID>
-               <EquipmentElementLevel>Site</EquipmentElementLevel>
-               <Location>
-                  <EquipmentID>789</EquipmentID>
-                  <EquipmentElementLevel>Area</EquipmentElementLevel>
-                  <Location>
-                     <EquipmentID>PRO</EquipmentID>
-                     <EquipmentElementLevel>storageZone</EquipmentElementLevel>
-                     <Location>
-                        <EquipmentID/>
-                        <EquipmentElementLevel>StorageModule</EquipmentElementLevel>
-                        <Location>
-                           <EquipmentID>DESPATCH</EquipmentID>
-                           <EquipmentElementLevel>StorageModule</EquipmentElementLevel>
-                        </Location>
-                     </Location>
-                  </Location>
-               </Location>
-            </Location>
-            <Quantity>
-               <QuantityString>5616.000</QuantityString>
-               <DataType>decimal</DataType>
-               <UnitOfMeasure>EA</UnitOfMeasure>
-            </Quantity>
-         </MaterialProducedActual>
-      </SegmentResponse>
-   </ProductionResponse>
+   <ProductionRequestID>20725187</ProductionRequestID>
+   <Recipe>100000000028949253</Recipe>
+   <MaterialDefinitionID>000000000043170672</MaterialDefinitionID>
+   <MaterialLotID>6214093310</MaterialLotID>
+   <MaterialSubLotID>00000000000000000123</MaterialSubLotID>
+   <Plant>1234</Plant>
+   <Warehouse>789</Warehouse>
+   <Type>PRO</Type>
+   <Section/>
+   <Bin>DESPATCH</Bin>
+   <Quantity>5616.000</Quantity>
+   <UnitOfMeasure>EA</UnitOfMeasure>
 </ProductionPerformance>
 ````
 
