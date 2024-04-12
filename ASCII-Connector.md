@@ -2,7 +2,7 @@ See [[Example Configuration]] for more information on the ASCII Input option.
 
 The ASCII Connector can be used for input and output.
 
-# ASCII Input Configuration
+# ASCII Map Configuration
 **config.xml**
 ````xml
     <map id="map408" enabled="Y" description="GEN ASCII File Fixed Column to XML">
