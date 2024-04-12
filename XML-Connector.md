@@ -121,11 +121,6 @@ This page is not intended to be a tutorial on XML and XSL, there are many resour
   <xsl:output encoding="UTF-8" indent="yes" method="xml"/>
   <xsl:strip-space elements="*"/>
 
-  <!-- CONFIG DATA -->
-  <xsl:variable name="HOSTREF">
-    <xsl:value-of select="c4j:getConfigItem('config', 'HostRef')"/>
-  </xsl:variable>
-
   <!-- Local Variables -->
 
   <xsl:variable name="DATENOW" select="current-dateTime()"/>
@@ -134,118 +129,40 @@ This page is not intended to be a tutorial on XML and XSL, there are many resour
   <xsl:template match="message">
 
   <ProductionPerformance>
-    <ID>
-      <xsl:value-of select="/message/messageRef"/>
-    </ID>
   
-    <Location>
-      <EquipmentID>
-        <xsl:value-of select="/message/messageData/productionDeclaration/plant"/>
-      </EquipmentID>
-      <EquipmentElementLevel>Site</EquipmentElementLevel>
-    </Location>
+    <ID><xsl:value-of select="/message/messageRef"/></ID>
+
+    <Plant><xsl:value-of select="/message/messageData/productionDeclaration/plant"/></Plant>
+    
+    <PublishedDate><xsl:value-of select="$MESSAGEDATE"/></PublishedDate>
   
-    <PublishedDate>
-      <xsl:value-of select="$MESSAGEDATE"/>
-    </PublishedDate>
+    <ProductionRequestID><xsl:value-of select="/message/messageData/productionDeclaration/processOrder"/></ProductionRequestID>
   
-    <ProductionResponse>
-      <ProductionRequestID>
-        <xsl:value-of select="/message/messageData/productionDeclaration/processOrder"/>
-      </ProductionRequestID>
-      <SegmentResponse>
-      <ID>
-        <xsl:value-of select="/message/messageData/productionDeclaration/recipe"/>
-      </ID>
-      <MaterialProducedActual>
-        <MaterialDefinitionID>
-          <xsl:variable name="MATERIAL_SHORT1" select="/message/messageData/productionDeclaration/material"/>
-          <xsl:variable name="MATERIAL_SHORT2" select="concat('00000000000000000000', $MATERIAL_SHORT1)"/>
-          <xsl:variable name="STRLEN" select="string-length($MATERIAL_SHORT2)"/>
-          <xsl:variable name="MATERIAL_LONG" select="substring($MATERIAL_SHORT2, $STRLEN - 18 + 1, 18)"/>
-          <xsl:value-of select="$MATERIAL_LONG"/>
-        </MaterialDefinitionID>
+    <Recipe><xsl:value-of select="/message/messageData/productionDeclaration/recipe"/></Recipe>
+      
+    <MaterialDefinitionID><xsl:value-of select="/message/messageData/productionDeclaration/material"/></MaterialDefinitionID>
         
-        <MaterialLotID>
-          <xsl:value-of select="/message/messageData/productionDeclaration/batch"/>
-        </MaterialLotID>
+    <MaterialLotID><xsl:value-of select="/message/messageData/productionDeclaration/batch"/></MaterialLotID>
         
-        <MaterialSubLotID>00<xsl:value-of select="/message/messageData/productionDeclaration/SSCC"/></MaterialSubLotID>
+    <MaterialSubLotID>00<xsl:value-of select="/message/messageData/productionDeclaration/SSCC"/></MaterialSubLotID>
         
-        <Location>
-          <EquipmentID>
-            <xsl:value-of select="/message/messageData/productionDeclaration/plant"/>
-          </EquipmentID>
-          <EquipmentElementLevel>Site</EquipmentElementLevel>
-          <Location>
-            <EquipmentID>
-              <xsl:value-of select="/message/messageData/productionDeclaration/warehouse"/>
-            </EquipmentID>
-            <EquipmentElementLevel>Area</EquipmentElementLevel>
-            <Location>
-              <EquipmentID>
-                <xsl:value-of select="/message/messageData/productionDeclaration/storageType"/>
-              </EquipmentID>
-              <EquipmentElementLevel>storageZone</EquipmentElementLevel>
-              <Location>
-                <EquipmentID>
-                  <xsl:value-of select="/message/messageData/productionDeclaration/storageSection"/>
-                </EquipmentID>
-                <EquipmentElementLevel>StorageModule</EquipmentElementLevel>
-                <Location>
-                  <EquipmentID>
-                    <xsl:value-of select="/message/messageData/productionDeclaration/storageBin"/>
-                  </EquipmentID>
-                  <EquipmentElementLevel>StorageModule</EquipmentElementLevel>
-                </Location>
-              </Location>
-            </Location>
-          </Location>
-        </Location>
-        <Quantity>
-          <QuantityString>
-            <xsl:value-of select="/message/messageData/productionDeclaration/productionQuantity"/>
-          </QuantityString>
-          <DataType>decimal</DataType>
-          <UnitOfMeasure>
-            <xsl:value-of select="/message/messageData/productionDeclaration/productionUOM"/>
-          </UnitOfMeasure>
-        </Quantity>
-        </MaterialProducedActual>
-        </SegmentResponse>
-    </ProductionResponse>
+    <Plant><xsl:value-of select="/message/messageData/productionDeclaration/plant"/></Plant>
+
+    <Warehouse><xsl:value-of select="/message/messageData/productionDeclaration/warehouse"/></Warehouse>
+
+    <Type><xsl:value-of select="/message/messageData/productionDeclaration/storageType"/></Type>
+
+    <Section><xsl:value-of select="/message/messageData/productionDeclaration/storageSection"/></Section>
+ 
+    <Bin><xsl:value-of select="/message/messageData/productionDeclaration/storageBin"/></Bin>
+
+    <Quantity><xsl:value-of select="/message/messageData/productionDeclaration/productionQuantity"/></Quantity>
+
+    <UnitOfMeasure><xsl:value-of select="/message/messageData/productionDeclaration/productionUOM"/></UnitOfMeasure>
   
   </ProductionPerformance>
     
   </xsl:template>
-
-  <!-- ================
-        FUNCTION get config data 
-        ================ -->
-
-  <xsl:function name="c4j:getConfigItem">
-    <xsl:param name="type"/>
-    <xsl:param name="string1"/>
-
-    <xsl:variable name="item_info" select="document('configData.xml')/lookup"/>
-
-    <xsl:value-of select="$item_info/item[@type = $type][@id = $string1]/value"/>
-
-  </xsl:function>
-
-  <!-- ================
-        FUNCTION get reference data 
-        ================ -->
-
-  <xsl:function name="c4j:getReferenceItem">
-    <xsl:param name="type"/>
-    <xsl:param name="string1"/>
-
-    <xsl:variable name="item_info" select="document('referenceData.xml')/lookup"/>
-
-    <xsl:value-of select="$item_info/item[@type = $type][@id = $string1]/value"/>
-
-  </xsl:function>
 
 </xsl:stylesheet>
 
