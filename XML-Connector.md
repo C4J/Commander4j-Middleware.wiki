@@ -111,9 +111,6 @@
 	<xsl:variable name="HOSTREF">
 		<xsl:value-of select="c4j:getConfigItem('config', 'HostRef')"/>
 	</xsl:variable>
-	<xsl:variable name="SAPUsername">
-		<xsl:value-of select="c4j:getConfigItem('config', 'SAPUsername')"/>
-	</xsl:variable>
 
 	<!-- Local Variables -->
 
@@ -122,113 +119,90 @@
 
 	<xsl:template match="message">
 
-		<ProductionPerformance>
-			<ID>
-				<xsl:value-of select="/message/messageRef"/>
-			</ID>
+<ProductionPerformance>
+	<ID>
+		<xsl:value-of select="/message/messageRef"/>
+	</ID>
 
+	<Location>
+		<EquipmentID>
+			<xsl:value-of select="/message/messageData/productionDeclaration/plant"/>
+		</EquipmentID>
+		<EquipmentElementLevel>Site</EquipmentElementLevel>
+	</Location>
+
+	<PublishedDate>
+		<xsl:value-of select="$MESSAGEDATE"/>
+	</PublishedDate>
+
+	<ProductionResponse>
+		<ProductionRequestID>
+			<xsl:value-of select="/message/messageData/productionDeclaration/processOrder"/>
+		</ProductionRequestID>
+		<SegmentResponse>
+		<ID>
+			<xsl:value-of select="/message/messageData/productionDeclaration/recipe"/>
+		</ID>
+		<MaterialProducedActual>
+			<MaterialDefinitionID>
+				<xsl:variable name="MATERIAL_SHORT1" select="/message/messageData/productionDeclaration/material"/>
+				<xsl:variable name="MATERIAL_SHORT2" select="concat('00000000000000000000', $MATERIAL_SHORT1)"/>
+				<xsl:variable name="STRLEN" select="string-length($MATERIAL_SHORT2)"/>
+				<xsl:variable name="MATERIAL_LONG" select="substring($MATERIAL_SHORT2, $STRLEN - 18 + 1, 18)"/>
+				<xsl:value-of select="$MATERIAL_LONG"/>
+			</MaterialDefinitionID>
+			
+			<MaterialLotID>
+				<xsl:value-of select="/message/messageData/productionDeclaration/batch"/>
+			</MaterialLotID>
+			
+			<MaterialSubLotID>00<xsl:value-of select="/message/messageData/productionDeclaration/SSCC"/></MaterialSubLotID>
+			
 			<Location>
 				<EquipmentID>
 					<xsl:value-of select="/message/messageData/productionDeclaration/plant"/>
 				</EquipmentID>
 				<EquipmentElementLevel>Site</EquipmentElementLevel>
-			</Location>
-
-			<PublishedDate>
-				<xsl:value-of select="$MESSAGEDATE"/>
-			</PublishedDate>
-
-			<ProductionResponse>
-				<ProductionRequestID>
-					<xsl:value-of select="/message/messageData/productionDeclaration/processOrder"/>
-				</ProductionRequestID>
-				<SegmentResponse>
-					<ID>
-						<xsl:value-of select="/message/messageData/productionDeclaration/recipe"/>
-					</ID>
-					<MaterialProducedActual>
-						<MaterialDefinitionID>
-							<xsl:variable name="MATERIAL_SHORT1" select="/message/messageData/productionDeclaration/material"/>
-							<xsl:variable name="MATERIAL_SHORT2" select="concat('00000000000000000000', $MATERIAL_SHORT1)"/>
-							<xsl:variable name="STRLEN" select="string-length($MATERIAL_SHORT2)"/>
-							<xsl:variable name="MATERIAL_LONG" select="substring($MATERIAL_SHORT2, $STRLEN - 18 + 1, 18)"/>
-							<xsl:value-of select="$MATERIAL_LONG"/>
-						</MaterialDefinitionID>
-						<MaterialLotID>
-							<xsl:value-of select="/message/messageData/productionDeclaration/batch"/>
-						</MaterialLotID>
-						<MaterialSubLotID>00<xsl:value-of select="/message/messageData/productionDeclaration/SSCC"/></MaterialSubLotID>
+				<Location>
+					<EquipmentID>
+						<xsl:value-of select="/message/messageData/productionDeclaration/warehouse"/>
+					</EquipmentID>
+					<EquipmentElementLevel>Area</EquipmentElementLevel>
+					<Location>
+						<EquipmentID>
+							<xsl:value-of select="/message/messageData/productionDeclaration/storageType"/>
+						</EquipmentID>
+						<EquipmentElementLevel>storageZone</EquipmentElementLevel>
 						<Location>
 							<EquipmentID>
-								<xsl:value-of select="/message/messageData/productionDeclaration/plant"/>
+								<xsl:value-of select="/message/messageData/productionDeclaration/storageSection"/>
 							</EquipmentID>
-							<EquipmentElementLevel>Site</EquipmentElementLevel>
+							<EquipmentElementLevel>StorageModule</EquipmentElementLevel>
 							<Location>
 								<EquipmentID>
-									<xsl:value-of select="/message/messageData/productionDeclaration/warehouse"/>
+									<xsl:value-of select="/message/messageData/productionDeclaration/storageBin"/>
 								</EquipmentID>
-								<EquipmentElementLevel>Area</EquipmentElementLevel>
-								<Location>
-									<EquipmentID>
-										<xsl:value-of select="/message/messageData/productionDeclaration/storageType"/>
-									</EquipmentID>
-									<EquipmentElementLevel>storageZone</EquipmentElementLevel>
-									<Location>
-										<EquipmentID>
-											<xsl:value-of select="/message/messageData/productionDeclaration/storageSection"/>
-										</EquipmentID>
-										<EquipmentElementLevel>StorageModule</EquipmentElementLevel>
-										<Location>
-											<EquipmentID>
-												<xsl:value-of select="/message/messageData/productionDeclaration/storageBin"/>
-											</EquipmentID>
-											<EquipmentElementLevel>StorageModule</EquipmentElementLevel>
-										</Location>
-									</Location>
-								</Location>
+								<EquipmentElementLevel>StorageModule</EquipmentElementLevel>
 							</Location>
-
-							<Globe_StorageLocation>
-								<xsl:value-of select="/message/messageData/productionDeclaration/storageLocation"/>
-							</Globe_StorageLocation>
 						</Location>
-						<Quantity>
-							<QuantityString>
-								<xsl:value-of select="/message/messageData/productionDeclaration/productionQuantity"/>
-							</QuantityString>
-							<DataType>decimal</DataType>
-							<UnitOfMeasure>
-								<xsl:value-of select="/message/messageData/productionDeclaration/productionUOM"/>
-							</UnitOfMeasure>
-						</Quantity>
-						<globe_Item>0001</globe_Item>
-						<xsl:variable name="STOCKTYPE" select="/message/messageData/productionDeclaration/status"/>
-						<globe_StockType>
-							<xsl:value-of select="c4j:getReferenceItem('C4JStockType', $STOCKTYPE)"/>
-						</globe_StockType>
-						<globe_PostingDate>
-							<xsl:value-of select="/message/messageData/productionDeclaration/productionDate"/>
-						</globe_PostingDate>
-						<globe_ExpirationDate>
-							<xsl:value-of select="/message/messageData/productionDeclaration/expiryDate"/>
-						</globe_ExpirationDate>
-						<globe_ProductionDate>
-							<xsl:value-of select="/message/messageData/productionDeclaration/productionDate"/>
-						</globe_ProductionDate>
-						<globe_GTIN>
-							<xsl:value-of select="/message/messageData/productionDeclaration/ean"/>
-						</globe_GTIN>
-						<globe_GTINVariant>
-							<xsl:value-of select="/message/messageData/productionDeclaration/variant"/>
-						</globe_GTINVariant>
-						<globe_ItemTexte/>
-					</MaterialProducedActual>
-				</SegmentResponse>
-			</ProductionResponse>
-			<globe_UserName>
-				<xsl:value-of select="$SAPUsername"/>
-			</globe_UserName>
-		</ProductionPerformance>
+					</Location>
+				</Location>
+			</Location>
+			<Quantity>
+				<QuantityString>
+					<xsl:value-of select="/message/messageData/productionDeclaration/productionQuantity"/>
+				</QuantityString>
+				<DataType>decimal</DataType>
+				<UnitOfMeasure>
+					<xsl:value-of select="/message/messageData/productionDeclaration/productionUOM"/>
+				</UnitOfMeasure>
+			</Quantity>
+			</MaterialProducedActual>
+			</SegmentResponse>
+	</ProductionResponse>
+
+</ProductionPerformance>
+		
 	</xsl:template>
 
 	<!-- ================
@@ -260,4 +234,5 @@
 	</xsl:function>
 
 </xsl:stylesheet>
+
 ````
