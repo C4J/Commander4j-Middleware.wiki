@@ -1,20 +1,20 @@
 ````xml
-    <map id="map107" enabled="Y"
-        description="NES C4J Production Declaration to B2MML S95 XML Production Declaration">
-        <input id="in1" description="Read C4J Prod Dec XML">
-            <type>XML</type>
-            <path>./interface/input/107 (NES C4J Production Declaration)</path>
-            <mask/>
-            <pollingInterval>1000</pollingInterval>
-            <XSLT>C4J_PRODDEC_XML_to_S95_PRODDEC_XML.xsl</XSLT>
-        </input>
+<map id="map107" enabled="Y" description="C4J Production Declaration to B2MML S95 XML Production Declaration">
+  <input id="in1" description="Read C4J Prod Dec XML">
+      <type>XML</type>
+      <path>./interface/input/107 (NES C4J Production Declaration)</path>
+      <mask/>
+      <pollingInterval>1000</pollingInterval>
+      <XSLT>C4J_PRODDEC_XML_to_S95_PRODDEC_XML.xsl</XSLT>
+  </input>
 
-        <output id="out1" enabled="Y" description="Write B2MML S95 XML Prod Dec">
-            <path>./interface/output/107 (NES B2MML S95 XML Production Declaration)</path>
-            <type>XML</type>
-            <XSLT/>
-        </output>
-    </map>
+  <output id="out1" enabled="Y" description="Write B2MML S95 XML Prod Dec">
+      <path>./interface/output/107 (NES B2MML S95 XML Production Declaration)</path>
+      <type>XML</type>
+      <XSLT/>
+  </output>
+</map>
+
 ````
 
 ````xml
