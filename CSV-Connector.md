@@ -1,5 +1,6 @@
 
 # CSV Input Configuration
+**config.xml**
 ````xml 
    <map id="map403" enabled="Y" description="GEN Comma Separated Variables">
         <input id="in1" description="Read GEN Comma Separated Variables">
