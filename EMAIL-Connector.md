@@ -28,6 +28,8 @@ Rather than putting email addresses in the middleware config directly the output
 
 The email addressed associated with the emailListID are held in the email.xml configuration file. See [[Email Configuration]] for additional information on this file.
 
+# EMAIL Settings
+**email.xml**
 ````xml
 <?xml version="1.0" encoding="UTF-8"?>
 <emailSettings>
