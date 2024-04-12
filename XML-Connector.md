@@ -1,3 +1,5 @@
+This page is not intended to be a tutorial on XML and XSL, there are many resources online which can do that. This document is designed to illustrate how the middleware application can be used to transform an input XML document into a modified output document.
+
 ````xml
 <map id="map107" enabled="Y" description="C4J Production Declaration to B2MML S95 XML Production Declaration">
   <input id="in1" description="Read C4J Prod Dec XML">
