@@ -78,25 +78,15 @@
                      </Location>
                   </Location>
                </Location>
-               <Globe_StorageLocation>0001</Globe_StorageLocation>
             </Location>
             <Quantity>
                <QuantityString>5616.000</QuantityString>
                <DataType>decimal</DataType>
                <UnitOfMeasure>EA</UnitOfMeasure>
             </Quantity>
-            <globe_Item>0001</globe_Item>
-            <globe_StockType>Unrestricted</globe_StockType>
-            <globe_PostingDate>2016-08-01T14:58:03</globe_PostingDate>
-            <globe_ExpirationDate>2018-08-31T00:00:00</globe_ExpirationDate>
-            <globe_ProductionDate>2016-08-01T14:58:03</globe_ProductionDate>
-            <globe_GTIN>0000000000123</globe_GTIN>
-            <globe_GTINVariant>00</globe_GTINVariant>
-            <globe_ItemTexte/>
          </MaterialProducedActual>
       </SegmentResponse>
    </ProductionResponse>
-   <globe_UserName>PUWISBECH</globe_UserName>
 </ProductionPerformance>
 ````
 
