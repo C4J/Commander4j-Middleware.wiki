@@ -1,4 +1,4 @@
-# EMAIL Configuration
+# EMAIL Map Configuration
 **config.xml**
 ````xml
     <map id="map02" enabled="Y" description="Email Send PDF">
