@@ -1,10 +1,103 @@
 
 ````xml
+<?xml version="1.0" encoding="UTF-8"?>
+<message>
+    <hostRef>service</hostRef>
+    <messageRef>12584314</messageRef>
+    <interfaceType>Production Declaration</interfaceType>
+    <messageInformation>SSCC=000000000000000123</messageInformation>
+    <interfaceDirection>Output</interfaceDirection>
+    <messageDate>2016-08-01T14:58:16</messageDate>
+    <messageData>
+        <productionDeclaration>
+            <SSCC>000000000000000123</SSCC>
+            <processOrder>20725187</processOrder>
+            <recipe>100000000028949253</recipe>
+            <requiredResource>P2VK1112</requiredResource>
+            <material>43170672</material>
+            <description>Self Sealing Stem Bolt</description>
+            <old_code/>
+            <ean>07613032213848</ean>
+            <variant>00</variant>
+            <status>Unrestricted</status>
+            <batch>6214093310</batch>
+            <batchStatus>Restricted</batchStatus>
+            <expiry_Mode>BATCH</expiry_Mode>
+            <expiryDate>2018-08-31T00:00:00</expiryDate>
+            <location>WISBECH</location>
+            <name>Wisbech</name>
+            <gln>0000000000123</gln>
+            <plant>1234</plant>
+            <warehouse>789</warehouse>
+            <storageLocation>0001</storageLocation>
+            <storageSection/>
+            <storageBin>DESPATCH</storageBin>
+            <storageType>PRO</storageType>
+            <productionQuantity>5616.000</productionQuantity>
+            <productionUOM>EA</productionUOM>
+            <confirmed>Y</confirmed>
+            <productionDate>2016-08-01T14:58:03</productionDate>
+        </productionDeclaration>
+    </messageData>
+</message>
 
 ````
 
 ````xml
-
+<?xml version="1.0" encoding="UTF-8"?><ProductionPerformance xmlns:c4j="http://www.commander4j.com">
+   <ID>12584314</ID>
+   <Location>
+      <EquipmentID>1234</EquipmentID>
+      <EquipmentElementLevel>Site</EquipmentElementLevel>
+   </Location>
+   <PublishedDate>2024-04-12T09:39:27</PublishedDate>
+   <ProductionResponse>
+      <ProductionRequestID>20725187</ProductionRequestID>
+      <SegmentResponse>
+         <ID>100000000028949253</ID>
+         <MaterialProducedActual>
+            <MaterialDefinitionID>000000000043170672</MaterialDefinitionID>
+            <MaterialLotID>6214093310</MaterialLotID>
+            <MaterialSubLotID>00000000000000000123</MaterialSubLotID>
+            <Location>
+               <EquipmentID>1234</EquipmentID>
+               <EquipmentElementLevel>Site</EquipmentElementLevel>
+               <Location>
+                  <EquipmentID>789</EquipmentID>
+                  <EquipmentElementLevel>Area</EquipmentElementLevel>
+                  <Location>
+                     <EquipmentID>PRO</EquipmentID>
+                     <EquipmentElementLevel>storageZone</EquipmentElementLevel>
+                     <Location>
+                        <EquipmentID/>
+                        <EquipmentElementLevel>StorageModule</EquipmentElementLevel>
+                        <Location>
+                           <EquipmentID>DESPATCH</EquipmentID>
+                           <EquipmentElementLevel>StorageModule</EquipmentElementLevel>
+                        </Location>
+                     </Location>
+                  </Location>
+               </Location>
+               <Globe_StorageLocation>0001</Globe_StorageLocation>
+            </Location>
+            <Quantity>
+               <QuantityString>5616.000</QuantityString>
+               <DataType>decimal</DataType>
+               <UnitOfMeasure>EA</UnitOfMeasure>
+            </Quantity>
+            <globe_Item>0001</globe_Item>
+            <globe_StockType>Unrestricted</globe_StockType>
+            <globe_PostingDate>2016-08-01T14:58:03</globe_PostingDate>
+            <globe_ExpirationDate>2018-08-31T00:00:00</globe_ExpirationDate>
+            <globe_ProductionDate>2016-08-01T14:58:03</globe_ProductionDate>
+            <globe_GTIN>0000000000123</globe_GTIN>
+            <globe_GTINVariant>00</globe_GTINVariant>
+            <globe_ItemTexte/>
+         </MaterialProducedActual>
+      </SegmentResponse>
+   </ProductionResponse>
+   <globe_UserName>PUWISBECH</globe_UserName>
+</ProductionPerformance>
 ````
 
 ````xsl
