@@ -1,5 +1,6 @@
 ````xml
 <map id="map430" enabled="Y" description="GEN XML to SOCKET">
+
    <input id="in1" description="Read XML Document">
        <type>XML</type>
        <path>./interface/input/430 (GEN XML to SOCKET)</path>
