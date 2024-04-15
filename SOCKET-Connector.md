@@ -26,7 +26,7 @@ The SOCKET Connector can be used for sending data to a device via a TCP/IP Socke
 </map>
 ````
 
-Sample XML.
+# Sample XML
 **Socket Data.xml**
 ````xml
 <?xml version="1.0" encoding="UTF-8"?>
