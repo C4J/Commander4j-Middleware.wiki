@@ -75,3 +75,6 @@ The SOCKET Connector can be used for sending data to a device via a TCP/IP Socke
     <line>*EOF*</line>
 </data>
 ````
+
+In this example the map assumes that the input document is in the correct format to be used by the connector. However you can read the data from a plain ASCII file or CSV and then apply a XSLT transformation to format the data into the format shown above.
+
