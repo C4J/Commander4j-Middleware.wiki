@@ -65,7 +65,7 @@ In the `<csvOptions>separator=,^quote="</csvOptions>` element you will see that 
 | use83GUID | Y or N | For backwards compatibility with legacy apps which don't support long filenames. Generates a filename in 8.3 format |
 | XSLT | filename | Not used|
 
-````text
+````csv
 01050213060215701000123780990210133980001,150213061500000017,15,15000,0210133,5021306021570,1008369,LS 2D BLU,1000,00123780
 01050213060215701000123780990210133980002,150213061500000017,15,15000,0210133,5021306021570,1008369,LS 2D BLU,1000,00123780
 01050213060215701000123780990210133980003,150213061500000017,15,15000,0210133,5021306021570,1008369,LS 2D BLU,1000,00123780
@@ -81,4 +81,190 @@ In the `<csvOptions>separator=,^quote="</csvOptions>` element you will see that 
 01050213060215701000123780990210133980013,150213061500000017,15,15000,0210133,5021306021570,1008369,LS 2D BLU,1000,00123780
 01050213060215701000123780990210133980014,150213061500000017,15,15000,0210133,5021306021570,1008369,LS 2D BLU,1000,00123780
 01050213060215701000123780990210133980015,150213061500000017,15,15000,0210133,5021306021570,1008369,LS 2D BLU,1000,00123780
+````
+
+````xml 
+<?xml version="1.0" encoding="UTF-8"?>
+<data cols="10" filename="GEN Comma Separated Variables 1.csv" rows="15" type="CSV">
+    <row id="1">
+        <col id="1">01050213060215701000123780990210133980001</col>
+        <col id="2">150213061500000017</col>
+        <col id="3">15</col>
+        <col id="4">15000</col>
+        <col id="5">0210133</col>
+        <col id="6">5021306021570</col>
+        <col id="7">1008369</col>
+        <col id="8">LS 2D BLU</col>
+        <col id="9">1000</col>
+        <col id="10">00123780</col>
+    </row>
+    <row id="2">
+        <col id="1">01050213060215701000123780990210133980002</col>
+        <col id="2">150213061500000017</col>
+        <col id="3">15</col>
+        <col id="4">15000</col>
+        <col id="5">0210133</col>
+        <col id="6">5021306021570</col>
+        <col id="7">1008369</col>
+        <col id="8">LS 2D BLU</col>
+        <col id="9">1000</col>
+        <col id="10">00123780</col>
+    </row>
+    <row id="3">
+        <col id="1">01050213060215701000123780990210133980003</col>
+        <col id="2">150213061500000017</col>
+        <col id="3">15</col>
+        <col id="4">15000</col>
+        <col id="5">0210133</col>
+        <col id="6">5021306021570</col>
+        <col id="7">1008369</col>
+        <col id="8">LS 2D BLU</col>
+        <col id="9">1000</col>
+        <col id="10">00123780</col>
+    </row>
+    <row id="4">
+        <col id="1">01050213060215701000123780990210133980004</col>
+        <col id="2">150213061500000017</col>
+        <col id="3">15</col>
+        <col id="4">15000</col>
+        <col id="5">0210133</col>
+        <col id="6">5021306021570</col>
+        <col id="7">1008369</col>
+        <col id="8">LS 2D BLU</col>
+        <col id="9">1000</col>
+        <col id="10">00123780</col>
+    </row>
+    <row id="5">
+        <col id="1">01050213060215701000123780990210133980005</col>
+        <col id="2">150213061500000017</col>
+        <col id="3">15</col>
+        <col id="4">15000</col>
+        <col id="5">0210133</col>
+        <col id="6">5021306021570</col>
+        <col id="7">1008369</col>
+        <col id="8">LS 2D BLU</col>
+        <col id="9">1000</col>
+        <col id="10">00123780</col>
+    </row>
+    <row id="6">
+        <col id="1">01050213060215701000123780990210133980006</col>
+        <col id="2">150213061500000017</col>
+        <col id="3">15</col>
+        <col id="4">15000</col>
+        <col id="5">0210133</col>
+        <col id="6">5021306021570</col>
+        <col id="7">1008369</col>
+        <col id="8">LS 2D BLU</col>
+        <col id="9">1000</col>
+        <col id="10">00123780</col>
+    </row>
+    <row id="7">
+        <col id="1">01050213060215701000123780990210133980007</col>
+        <col id="2">150213061500000017</col>
+        <col id="3">15</col>
+        <col id="4">15000</col>
+        <col id="5">0210133</col>
+        <col id="6">5021306021570</col>
+        <col id="7">1008369</col>
+        <col id="8">LS 2D BLU</col>
+        <col id="9">1000</col>
+        <col id="10">00123780</col>
+    </row>
+    <row id="8">
+        <col id="1">01050213060215701000123780990210133980008</col>
+        <col id="2">150213061500000017</col>
+        <col id="3">15</col>
+        <col id="4">15000</col>
+        <col id="5">0210133</col>
+        <col id="6">5021306021570</col>
+        <col id="7">1008369</col>
+        <col id="8">LS 2D BLU</col>
+        <col id="9">1000</col>
+        <col id="10">00123780</col>
+    </row>
+    <row id="9">
+        <col id="1">01050213060215701000123780990210133980009</col>
+        <col id="2">150213061500000017</col>
+        <col id="3">15</col>
+        <col id="4">15000</col>
+        <col id="5">0210133</col>
+        <col id="6">5021306021570</col>
+        <col id="7">1008369</col>
+        <col id="8">LS 2D BLU</col>
+        <col id="9">1000</col>
+        <col id="10">00123780</col>
+    </row>
+    <row id="10">
+        <col id="1">01050213060215701000123780990210133980010</col>
+        <col id="2">150213061500000017</col>
+        <col id="3">15</col>
+        <col id="4">15000</col>
+        <col id="5">0210133</col>
+        <col id="6">5021306021570</col>
+        <col id="7">1008369</col>
+        <col id="8">LS 2D BLU</col>
+        <col id="9">1000</col>
+        <col id="10">00123780</col>
+    </row>
+    <row id="11">
+        <col id="1">01050213060215701000123780990210133980011</col>
+        <col id="2">150213061500000017</col>
+        <col id="3">15</col>
+        <col id="4">15000</col>
+        <col id="5">0210133</col>
+        <col id="6">5021306021570</col>
+        <col id="7">1008369</col>
+        <col id="8">LS 2D BLU</col>
+        <col id="9">1000</col>
+        <col id="10">00123780</col>
+    </row>
+    <row id="12">
+        <col id="1">01050213060215701000123780990210133980012</col>
+        <col id="2">150213061500000017</col>
+        <col id="3">15</col>
+        <col id="4">15000</col>
+        <col id="5">0210133</col>
+        <col id="6">5021306021570</col>
+        <col id="7">1008369</col>
+        <col id="8">LS 2D BLU</col>
+        <col id="9">1000</col>
+        <col id="10">00123780</col>
+    </row>
+    <row id="13">
+        <col id="1">01050213060215701000123780990210133980013</col>
+        <col id="2">150213061500000017</col>
+        <col id="3">15</col>
+        <col id="4">15000</col>
+        <col id="5">0210133</col>
+        <col id="6">5021306021570</col>
+        <col id="7">1008369</col>
+        <col id="8">LS 2D BLU</col>
+        <col id="9">1000</col>
+        <col id="10">00123780</col>
+    </row>
+    <row id="14">
+        <col id="1">01050213060215701000123780990210133980014</col>
+        <col id="2">150213061500000017</col>
+        <col id="3">15</col>
+        <col id="4">15000</col>
+        <col id="5">0210133</col>
+        <col id="6">5021306021570</col>
+        <col id="7">1008369</col>
+        <col id="8">LS 2D BLU</col>
+        <col id="9">1000</col>
+        <col id="10">00123780</col>
+    </row>
+    <row id="15">
+        <col id="1">01050213060215701000123780990210133980015</col>
+        <col id="2">150213061500000017</col>
+        <col id="3">15</col>
+        <col id="4">15000</col>
+        <col id="5">0210133</col>
+        <col id="6">5021306021570</col>
+        <col id="7">1008369</col>
+        <col id="8">LS 2D BLU</col>
+        <col id="9">1000</col>
+        <col id="10">00123780</col>
+    </row>
+</data>
 ````
