@@ -78,7 +78,7 @@ In the `<csvOptions>separator=,^quote="</csvOptions>` element you will see that 
 # CSV to XML Intermediate Format
 ````xml 
 <?xml version="1.0" encoding="UTF-8"?>
-<data cols="10" filename="GEN Comma Separated Variables 1.csv" rows="15" type="CSV">
+<data cols="10" filename="GEN Comma Separated Variables 1.csv" rows="5" type="CSV">
     <row id="1">
         <col id="1">01050213060215701000123780990210133980001</col>
         <col id="2">150213061500000017</col>
