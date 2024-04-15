@@ -19,4 +19,5 @@
     </map>
 ````
 
-This Connector is designed to automatically print PDF files whenever they are found in the nominated directory
+This Connector is designed to automatically print PDF files whenever they are found in the nominated directory.
+You will notice that you can specify the name of a print queue in the element `<queueName>HP8600</queueName>`
