@@ -1,3 +1,7 @@
+The SOCKET Connector can be used for sending data to a device via a TCP/IP Socket Connection.
+
+# SOCKET Map Configuration
+**config.xml**
 ````xml
 <map id="map430" enabled="Y" description="GEN XML to SOCKET">
 
