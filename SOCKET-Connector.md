@@ -108,4 +108,6 @@ Such an example would look something like this.
 
 The above illustration adds the following element `<XSLT>CSV_to_SOCKET.xsl</XSLT>` and it would need to transform the XML internal representation of the CSV data into the SOCKET message format.
 
+For an exmaple of how CSV data is loaded into an intermediate XML document refer to the [[CSV Connector]] documentation
+
 
