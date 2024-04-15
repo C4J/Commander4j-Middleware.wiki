@@ -1,24 +1,24 @@
 ````xml
-    <map id="map430" enabled="Y" description="GEN XML to SOCKET">
-        <input id="in1" description="Read XML Document">
-            <type>XML</type>
-            <path>./interface/input/430 (GEN XML to SOCKET)</path>
-            <mask/>
-            <pollingInterval>1000</pollingInterval>
-            <XSLT/>
-        </input>
+<map id="map430" enabled="Y" description="GEN XML to SOCKET">
+   <input id="in1" description="Read XML Document">
+       <type>XML</type>
+       <path>./interface/input/430 (GEN XML to SOCKET)</path>
+       <mask/>
+       <pollingInterval>1000</pollingInterval>
+       <XSLT/>
+   </input>
 
-        <output id="out1" enabled="Y" description="Send to Host">
-            <path>./interface/output/430 (GEN XML to SOCKET)</path>
-            <type>SOCKET</type>
-            <host>
-                <ip>127.0.0.1</ip>
-                <socket>8000</socket>
-            </host>
-            <copies>2</copies>
-            <XSLT/>
-        </output>
-    </map>
+   <output id="out1" enabled="Y" description="Send to Host">
+       <path>./interface/output/430 (GEN XML to SOCKET)</path>
+       <type>SOCKET</type>
+       <host>
+          <ip>127.0.0.1</ip>
+          <socket>8000</socket>
+       </host>
+       <copies>2</copies>
+       <XSLT/>
+   </output>
+</map>
 ````
 
 ````xml
