@@ -78,3 +78,34 @@ The SOCKET Connector can be used for sending data to a device via a TCP/IP Socke
 
 In this example the map assumes that the input document is in the correct format to be used by the connector. However you can read the data from a plain ASCII file or CSV and then apply a XSLT transformation to format the data into the format shown above.
 
+Such an example would look something like this.
+
+# CSV to SOCKET Map Configuration
+**config.xml**
+````xml
+<map id="map430" enabled="Y" description="GEN XML to SOCKET">
+
+   <input id="in1" description="Read XML Document">
+       <type>XML</type>
+       <path>./interface/input/430 (GEN XML to SOCKET)</path>
+       <mask/>
+       <pollingInterval>1000</pollingInterval>
+       <XSLT>CSV_to_SOCKET.xsl</XSLT>
+   </input>
+
+   <output id="out1" enabled="Y" description="Send to Host">
+       <path>./interface/output/430 (GEN XML to SOCKET)</path>
+       <type>SOCKET</type>
+       <host>
+          <ip>127.0.0.1</ip>
+          <socket>8000</socket>
+       </host>
+       <copies>2</copies>
+       <XSLT/>
+   </output>
+</map>
+````
+
+The above illustration adds the following element `<XSLT>CSV_to_SOCKET.xsl</XSLT>` and it would need to transform the XML internal representation of the CSV data into the SOCKET message format.
+
+
