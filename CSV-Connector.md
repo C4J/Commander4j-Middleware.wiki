@@ -65,6 +65,8 @@ In the `<csvOptions>separator=,^quote="</csvOptions>` element you will see that 
 | use83GUID | Y or N | For backwards compatibility with legacy apps which don't support long filenames. Generates a filename in 8.3 format |
 | XSLT | filename | Not used|
 
+# CSV Example Input
+**GEN Comma Separated Variables 1.csv**
 ````csv
 01050213060215701000123780990210133980001,150213061500000017,15,15000,0210133,5021306021570,1008369,LS 2D BLU,1000,00123780
 01050213060215701000123780990210133980002,150213061500000017,15,15000,0210133,5021306021570,1008369,LS 2D BLU,1000,00123780
@@ -83,6 +85,7 @@ In the `<csvOptions>separator=,^quote="</csvOptions>` element you will see that 
 01050213060215701000123780990210133980015,150213061500000017,15,15000,0210133,5021306021570,1008369,LS 2D BLU,1000,00123780
 ````
 
+# CSV to XML Intermediate Format
 ````xml 
 <?xml version="1.0" encoding="UTF-8"?>
 <data cols="10" filename="GEN Comma Separated Variables 1.csv" rows="15" type="CSV">
