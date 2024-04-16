@@ -36,7 +36,7 @@ The install progress is displayed.
 <br>
 This message will be displayed when the install is complete.
 
-At this point you can run the Middleware GUI application which is just a standard visual status display.
+At this point you can run the [[Middleware GUI]] application which is just a standard visual status display.
 
 However the middlware application is intended to be an always on backgroud task which just processes messages without any interaction.
 
