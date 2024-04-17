@@ -13,7 +13,7 @@
         <output id="out1" enabled="Y" description="Print PDF Document to HP8600">
             <path>./interface/output/428 (GEN Print PDF)</path>
             <type>PDF_PRINT</type>
-            <queueName>HP8600</queueName>
+            <queueName></queueName>
             <XSLT/>
         </output>
     </map>
