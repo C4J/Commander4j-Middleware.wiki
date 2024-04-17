@@ -27,6 +27,7 @@ In the `<csvOptions>separator=,^quote="</csvOptions>` element you will see that 
 
 <img width="495" alt="delimiter" src="https://github.com/C4J/Commander4j-Middleware/assets/20553038/92214cc5-d42e-42a3-a375-89b79137edd9">
 
+NOTE that if you don't want a quote character this should be represented `<csvOptions>separator=,^quote=none</csvOptions>`
 
 # CSV Output Configuration
 ````xml 
