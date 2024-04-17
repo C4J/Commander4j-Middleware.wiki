@@ -2,7 +2,7 @@
 # CSV Map Configuration
 **config.xml**
 ````xml 
-   <map id="map403" enabled="Y" description="GEN Comma Separated Variables">
+   <map id="Map04" enabled="Y" description="GEN Comma Separated Variables">
         <input id="in1" description="Read GEN Comma Separated Variables">
             <type>CSV</type>
             <path>./interface/input/403 (GEN Comma Separated Variables)</path>
