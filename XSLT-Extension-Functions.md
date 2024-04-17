@@ -37,7 +37,8 @@ A list of these extension functions is to be found below.
 ### subString
 ### trim
 
-**config.xml**
+# XSLT Function Demo
+**Map14_XML_Functions.xsl**
 ````xml
 <?xml version="1.0" encoding="UTF-8"?>
 <xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform" 
