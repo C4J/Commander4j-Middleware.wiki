@@ -5,7 +5,7 @@ The ASCII Connector can be used for input and output.
 # ASCII Map Configuration
 **config.xml**
 ````xml
-    <map id="map408" enabled="Y" description="GEN ASCII File Fixed Column to XML">
+    <map id="Map02" enabled="Y" description="GEN ASCII File Fixed Column to XML">
         <input id="in1" description="Read ASCII Flat File">
             <type>ASCII</type>
             <path>./interface/input/408 (GEN ASCII File Fixed Column)</path>
@@ -28,7 +28,7 @@ The above scenario is documented in some detail within the [[Example Configurati
 
 # ASCII Output Configuration
 ````xml
-    <map id="map412" enabled="Y" description="GEN XML to ASCII Flat File">
+    <map id="Map09" enabled="Y" description="GEN XML to ASCII Flat File">
         <input id="in1" description="Read XML File">
             <type>XML</type>
             <path>./interface/input/412 (GEN C4J Prod Dec to ASCII Flat File)</path>
