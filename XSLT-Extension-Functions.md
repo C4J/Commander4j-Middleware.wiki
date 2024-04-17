@@ -2,7 +2,9 @@ The Middleware uses XSLT extensively to transform XML into different formats. Th
 
 The Middeware uses a Java Library from [Saxonica](https://www.saxonica.com/download/java.xml). This application uses the Saxon-HE version of the library.
 
-If you look at the example XSL below you may notice a line `xmlns:c4j_XSLT_Ext="http://com.commander4j.Transformation"` which enables the SAXON library to invoke some pre-defined extension functions which are included in the c4jMiddleware.jar file.
+If you look at the example XSL below you may notice the line 
+`xmlns:c4j_XSLT_Ext="http://com.commander4j.Transformation"`.
+This enables the SAXON library to invoke some pre-defined extension functions which are included in the c4jMiddleware.jar file.
 
 Some of the functions are used in the example below.
 
