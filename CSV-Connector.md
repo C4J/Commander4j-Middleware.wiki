@@ -29,11 +29,7 @@ In the `<csvOptions>separator=,^quote="</csvOptions>` element you will see that 
 
 <br>
 <br>
-NOTE that if you don't want a quote character this should be represented 
-
-``
-<csvOptions>separator=,^quote=none</csvOptions>
-``
+NOTE that if you don't want a quote character this should be represented ``<csvOptions>separator=,^quote=none</csvOptions>``
 
 # CSV Output Configuration
 ````xml 
