@@ -29,7 +29,8 @@ In the `<csvOptions>separator=,^quote="</csvOptions>` element you will see that 
 
 <br>
 <br>
-NOTE that if you don't want a quote character this should be represented 
+NOTE that if you don't want a quote character this should be represented as shown below with **none** used as the value.
+
 ``
 <csvOptions>separator=,^quote=none</csvOptions>
 ``
