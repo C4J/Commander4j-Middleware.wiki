@@ -6,11 +6,11 @@ If you look at the example XSL below you may notice a line `xmlns:c4j_XSLT_Ext="
 
 Some of the functions are used in the example below.
 
-` <col id="3"><xsl:value-of select="c4j_XSLT_Ext:removeCommas(description)"/></col>`
+`<xsl:value-of select="c4j_XSLT_Ext:removeCommas(description)"/>`
 
-`<col id="6"><xsl:value-of select="c4j_XSLT_Ext:formatDate(productionDate, 'yyyy-MM-dd''T''HH:mm:ss', 'ddMMyy')"/></col>`
+`<xsl:value-of select="c4j_XSLT_Ext:formatDate(productionDate, 'yyyy-MM-dd''T''HH:mm:ss', 'ddMMyy')"/>`
 
-`<col id="13"><xsl:value-of select="old_code"/><xsl:value-of select="c4j_XSLT_Ext:subString($sscc, 8, 9)"/></col>`
+`<xsl:value-of select="c4j_XSLT_Ext:subString($sscc, 8, 9)"/>`
 
 A list of these extension functions is to be found below.
 
