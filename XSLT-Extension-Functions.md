@@ -181,3 +181,106 @@ A list of these extension functions is to be found below.
   </xsl:template>
 </xsl:stylesheet>
 ````
+
+# XML Sample Input
+````xml
+<?xml version="1.0" encoding="UTF-8"?>
+<message>
+    <SSCC>000000000000000123</SSCC>
+    <processOrder>00020725187</processOrder>
+    <productionDate>2016-08-01T14:58:03</productionDate>
+    <recipe>000000000028949253</recipe>
+    <requiredResource>P2VK1112</requiredResource>
+    <material>43170672</material>
+    <description>Reverse Ratcheting Router, Large</description>
+    <group1>001,002,003</group1>
+    <group2>AAA BBB CCC</group2>
+    <old_code>C</old_code>
+    <ean>7613032213848</ean>
+    <variant>0</variant>
+    <status>Unrestricted</status>
+    <batch>6214093310</batch>
+    <batchStatus>Restricted</batchStatus>
+    <expiry_Mode>BATCH</expiry_Mode>
+    <expiryDate>2018-08-31T00:00:00</expiryDate>
+    <location>EARTH</location>
+    <name>Earth</name>
+    <gln>5000161800292</gln>
+    <plant>1234</plant>
+    <warehouse>678</warehouse>
+    <shortdate1>17042024</shortdate1>
+    <shortdate2>14-04-24 16:57:34</shortdate2>
+    <shortdate3>14-APR-24</shortdate3>
+    <storageLocation>0001</storageLocation>
+    <storageSection>999   </storageSection>
+    <storageBin>DESPATCH</storageBin>
+    <storageType>PRO</storageType>
+    <productionQuantity>5616.000</productionQuantity>
+    <productionUOM>EA</productionUOM>
+    <confirmed>Y</confirmed>
+</message>
+````
+
+# XML Sample Output
+````xml
+<?xml version="1.0" encoding="UTF-8"?>
+<function_demo>
+<!--Function substring(string,start,length)-->
+   <input>000000000000000123</input>
+   <output>000000012</output>
+   <!--Function removeLeadingZeros(string)-->
+   <input>00020725187</input>
+   <output>20725187</output>
+   <!--Function formatDate(string,string,string)-->
+   <input>2016-08-01T14:58:03</input>
+   <output>010816</output>
+   <!--Function ISO_Date_to_date_MMYYYY(string)-->
+   <input>2016-08-01T14:58:03</input>
+   <output>082016</output>
+   <!--Function ISO_Date_to_date_DD_MM_YYYY_HH_MM_SS(string)-->
+   <input>2016-08-01T14:58:03</input>
+   <output>01-08-2016 14:58:03</output>
+   <!--Function ISO_Date_to_date_DDMMYYYY(string)-->
+   <input>2016-08-01T14:58:03</input>
+   <output>01082016</output>
+   <!--Function removeCommas(string)-->
+   <input>001,002,003</input>
+   <output>001 002 003</output>
+   <!--Function removeSpaces(string)-->
+   <input>AAA BBB CCC</input>
+   <output>AAABBBCCC</output>
+   <!--Function trim(string)-->
+   <input>999   </input>
+   <output>999</output>
+   <!--Function padVariant(string)-->
+   <storageSection>:999   :</storageSection>
+   <input>0</input>
+   <output>00</output>
+   <!--Function padEAN(string)-->
+   <input>7613032213848</input>
+   <output>07613032213848</output>
+   <!--Function padStringLeft(string,integer,character)-->
+   <input>1234</input>
+   <output>XXXXXX1234</output>
+   <!--Function padStringRight(string,integer,character)-->
+   <input>1234</input>
+   <output>1234XXXXXX</output>
+   <!--Function getISODateTimeString()-->
+   <output>2024-04-17T18:32:31</output>
+   <!--Function getISODateTimeFilenameString()-->
+   <output>2024_04_17_18_32_31</output>
+   <!--Function date_DDMMYYYY_to_ISO_Date(string)-->
+   <input>17042024</input>
+   <output>2024-04-17T00:00:00</output>
+   <!--Function date_DD_MM_YY_HH_MM_SS_to_ISO_Date(string)-->
+   <input>14-04-24 16:57:34</input>
+   <output>2024-04-14 16:57:34</output>
+   <!--Function date_DD_MMM_YY_to_ISO_Date(string)-->
+   <input>14-APR-24</input>
+   <output>2024-04-14T00:00:00</output>
+   <!--Function concat(string,string)-->
+   <input1>43170672</input1>
+   <input2>6214093310</input2>
+   <output>431706726214093310</output>
+</function_demo>
+````
