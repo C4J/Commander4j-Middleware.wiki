@@ -1,7 +1,7 @@
 # PDF_PRINT Map Configuration
 **config.xml**
 ````xml
-    <map id="map428" enabled="Y" description="GEN PDF Document to printer queue.">
+    <map id="Map06" enabled="Y" description="GEN PDF Document to printer queue.">
         <input id="in1" description="Read PDF Document">
             <type>PDF_PRINT</type>
             <path>./interface/input/428 (GEN Print PDF)</path>
