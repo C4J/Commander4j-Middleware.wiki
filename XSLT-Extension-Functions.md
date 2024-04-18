@@ -17,6 +17,7 @@ Some of the functions are used in the example below.
 A list of these extension functions is to be found below.
 
 ### ISO_Date_to_date_DDMMYYYY
+This function takes a date (string) in the format YYYY-MM-DD HH:MM:SS and converts it into the format DDMMYYYY
 ### ISO_Date_to_date_DD_MM_YYYY_HH_MM_SS
 ### ISO_Date_to_date_MMYYYY
 ### concat
