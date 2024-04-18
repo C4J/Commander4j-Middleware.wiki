@@ -18,7 +18,15 @@ A list of these extension functions is to be found below.
 
 ### ISO_Date_to_date_DDMMYYYY
 This function takes a date (string) in the format YYYY-MM-DD HH:MM:SS and converts it into the format DDMMYYYY
+
 ### ISO_Date_to_date_DD_MM_YYYY_HH_MM_SS
+This function takes a date (string) in the format YYYY-MM-DD HH:MM:SS and converts it into the format DD-MM-YYYY HH:MM:SS  
+````xml   
+<!--Function ISO_Date_to_date_DD_MM_YYYY_HH_MM_SS(string)-->
+<input>2016-08-01T14:58:03</input>
+<output>01-08-2016 14:58:03</output>
+````
+
 ### ISO_Date_to_date_MMYYYY
 ### concat
 ### date_DD_MMM_YY_to_ISO_Date
