@@ -5,18 +5,18 @@ The ASCII Connector can be used for input and output.
 # ASCII Map Configuration
 **config.xml**
 ````xml
-    <map id="Map02" enabled="Y" description="GEN ASCII File Fixed Column to XML">
+    <map id="Map02" enabled="Y" description="ASCII File Fixed Column to XML">
         <input id="in1" description="Read ASCII Flat File">
             <type>ASCII</type>
-            <path>./interface/input/408 (GEN ASCII File Fixed Column)</path>
+            <path>./interface/input/Map02 ASCII to XML</path>
             <mask/>
             <inputPattern>1-4,18-21</inputPattern>
             <pollingInterval>1000</pollingInterval>
-            <XSLT>ASCII_to_XML_Example.xsl</XSLT>
+            <XSLT>Map02_ASCII_to_XML.xsl</XSLT>
         </input>
 
         <output id="out1" enabled="Y" description="Write XML">
-            <path>./interface/output/408 (GEN XML)</path>
+            <path>./interface/output/Map02 ASCII to XML</path>
             <type>XML</type>
             <XSLT/>
         </output>
@@ -28,17 +28,17 @@ The above scenario is documented in some detail within the [[Example Configurati
 
 # ASCII Output Configuration
 ````xml
-    <map id="Map09" enabled="Y" description="GEN XML to ASCII Flat File">
+    <map id="Map09" enabled="Y" description="XML to ASCII Flat File">
         <input id="in1" description="Read XML File">
             <type>XML</type>
-            <path>./interface/input/412 (GEN C4J Prod Dec to ASCII Flat File)</path>
+            <path>./interface/input/Map09 XML to ASCII</path>
             <mask/>
             <pollingInterval>1000</pollingInterval>
-            <XSLT>C4J_PRODDEC_XML_to_ASCII_Flat_File.xsl</XSLT>
+            <XSLT>Map09_XML_to_ASCII.xsl</XSLT>
         </input>
 
         <output id="out1" enabled="Y" description="Write ASCII File">
-            <path>./interface/output/412 (GEN ASCII Fix Column)</path>
+            <path>./interface/output/Map09 XML to ASCII</path>
             <type>ASCII</type>
             <outputPattern>1-10,12-21,23-32</outputPattern>
             <XSLT/>
