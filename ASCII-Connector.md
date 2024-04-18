@@ -2,7 +2,7 @@ See [[Example Configuration]] for more information on the ASCII Input option.
 
 The ASCII Connector can be used for input and output.
 
-# ASCII Map Configuration
+# ASCII Input Map Configuration
 **config.xml**
 ````xml
     <map id="Map02" enabled="Y" description="ASCII File Fixed Column to XML">
@@ -26,7 +26,7 @@ The unique setting which is important above is the `<inputPattern>1-4,18-21</inp
 
 The above scenario is documented in some detail within the [[Example Configuration]] page.
 
-# ASCII Output Configuration
+# ASCII Map Output Configuration
 ````xml
     <map id="Map09" enabled="Y" description="XML to ASCII Flat File">
         <input id="in1" description="Read XML File">
