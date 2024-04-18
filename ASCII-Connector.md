@@ -40,13 +40,13 @@ The above scenario is documented in some detail within the [[Example Configurati
         <output id="out1" enabled="Y" description="Write ASCII File">
             <path>./interface/output/Map09 XML to ASCII</path>
             <type>ASCII</type>
-            <outputPattern>1-10,12-21,23-32</outputPattern>
+            <outputPattern>1-10,12-21,23-53</outputPattern>
             <XSLT/>
         </output>
     </map>
 ````
 
-The output connector is very similar to configure and in this example we use a XSL file called to create a Flat ASCII file from a standard Commander4j XML message. The XSL source in this example looks like this. In this scenario we want to extract and export the order, material and quantity from the xml and write to a flat ascii file. We are going to write the data to 3 column ranges define in `<outputPattern>1-10,12-21,23-32</outputPattern>`
+The output connector is very similar to configure and in this example we use a XSL file called to create a Flat ASCII file from a standard Commander4j XML message. The XSL source in this example looks like this. In this scenario we want to extract and export the order, material and description from the xml and write to a flat ascii file. We are going to write the data to 3 column ranges define in `<outputPattern>1-10,12-21,23-53</outputPattern>`
 
 ## Sample XSL File
 Map09_XML_to_ASCII.xsl
