@@ -144,7 +144,7 @@ When the XSL executed against the input XML the above intermediate file is creat
 
 ## Output ASCII
 ````text
-20725187   43170672   5616
+20725187   43170672   Self Seali
 ````
 
 This is the output from the transformation. The intermediate files can be found in the interface/log directory. For more information see the  [[Example Configuration]]
