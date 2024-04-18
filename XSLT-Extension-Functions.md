@@ -35,7 +35,18 @@ This function takes a date (string) in the format YYYY-MM-DD HH:MM:SS and conver
 ````
 
 ### ISO_Date_to_date_MMYYYY
+This function takes a date (string) in the format YYYY-MM-DD HH:MM:SS and converts it into the format MMYYYY
+
+````xml  
+<!--Function ISO_Date_to_date_MMYYYY(string)-->
+<input>2016-08-01T14:58:03</input>
+<output>082016</output>
+````
 ### concat
+````xml  
+
+````
+
 ### date_DD_MMM_YY_to_ISO_Date
 ### date_DD_MM_YY_HH_MM_SS_to_ISO_Date
 ### date_DDMMYYYY_to_ISO_Date
