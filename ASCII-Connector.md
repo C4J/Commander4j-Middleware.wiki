@@ -148,7 +148,19 @@ XML to ASCII Flat File 1.xml
    <row id="1">
       <col id="1">20725187</col>
       <col id="2">43170672</col>
-      <col id="3">5616</col>
+      <col id="3">Self Sealing Stem Bolt</col>
+      <col id="4">5616</col>
+      <col id="5">Earth</col>
+      <col id="6">01-Aug-2016</col>
+      <col id="7">6214093310</col>
+      <col id="8">000000000000000123</col>
+      <col id="9">31-Aug-2018</col>
+      <col id="10">734</col>
+      <col id="11">0001</col>
+      <col id="12">31-Aug-2018</col>
+      <col id="13">01-Aug-2016</col>
+      <col id="14"/>
+      <col id="15">000000012</col>
    </row>
 </data>
 ````
@@ -156,7 +168,7 @@ When the XSL executed against the input XML the above intermediate file is creat
 
 ## Output ASCII
 ````text
-20725187   43170672   Self Seali
+20725187   43170672   Self Sealing Stem Bolt         
 ````
 
 This is the output from the transformation. The intermediate files can be found in the interface/log directory. For more information see the  [[Example Configuration]]
