@@ -92,7 +92,7 @@ Map09_XML_to_ASCII.xsl
 </xsl:stylesheet>
 ````
 
-The above style sheet creates a intermediate XML file which is then passed to the ASCII connector to write the flat file. It is important to match the number of columns extracted with the XSL to the number of columns defined in the output connector.
+The above style sheet creates a intermediate XML file which is then passed to the ASCII connector to write the flat file. It is important to match the number of columns extracted with the XSL to the number of columns defined in the output connector. You will notice that the XSL includes some functions. The description for example uses a function to remove commas. You can find more information regardin these functions in [[XSLT Extension Functions]]
 
 Lets work through the sample files to understand what is happening here.
 
