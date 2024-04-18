@@ -49,7 +49,7 @@ The above scenario is documented in some detail within the [[Example Configurati
 The output connector is very similar to configure and in this example we use a XSL file called to create a Flat ASCII file from a standard Commander4j XML message. The XSL source in this example looks like this. In this scenario we want to extract and export the order, material and quantity from the xml and write to a flat ascii file. We are going to write the data to 3 column ranges define in `<outputPattern>1-10,12-21,23-32</outputPattern>`
 
 ## Sample XSL File
-C4J_PRODDEC_XML_to_ASCII_Flat_File.xsl
+Map09_XML_to_ASCII.xsl
 ````xsl
 <?xml version="1.0" encoding="UTF-8"?>
 <xsl:stylesheet xmlns:xsl="http://www.w3.org/1999/XSL/Transform" 
