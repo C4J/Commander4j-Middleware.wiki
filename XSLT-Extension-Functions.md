@@ -43,8 +43,13 @@ This function takes a date (string) in the format YYYY-MM-DD HH:MM:SS and conver
 <output>082016</output>
 ````
 ### concat
-````xml  
+This function takes two strings as parameters and returns a single result string of the two inputs combined.
 
+````xml  
+<!--Function concat(string,string)-->
+<input1>43170672</input1>
+<input2>6214093310</input2>
+<output>431706726214093310</output>
 ````
 
 ### date_DD_MMM_YY_to_ISO_Date
